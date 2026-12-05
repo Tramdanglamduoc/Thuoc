@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nhóm thuốc — Thuốc</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a href="index.html" class="logo"><span class="logo-pill"></span>Thuốc</a>
+    <nav>
+      <a href="danh-sach.html">Thuốc A–Z</a>
+      <a href="nhom-thuoc.html" aria-current="page">Nhóm thuốc</a>
+      <a href="ta-duoc.html">Tá dược</a>
+      <a href="about.html">Giới thiệu</a>
+    </nav>
+  </header>
+
+  <main class="page wide">
+    <div id="az">
+      <nav class="crumbs"><a href="index.html">Trang chủ</a> › Nhóm thuốc</nav>
+      <h1>Nhóm thuốc</h1>
+      <p class="muted">Một loại thuốc có thể được phân loại theo cấu trúc hoá học của hoạt chất, hoặc theo cách nó được dùng để điều trị một tình trạng cụ thể. Mỗi thuốc có thể thuộc một hoặc nhiều nhóm thuốc.</p>
+      <nav id="letters" class="letters" aria-label="Nhóm thuốc theo chữ cái"></nav>
+      <div id="az-list"></div>
+    </div>
+    <div id="group-view" hidden></div>
+  </main>
+
+  <footer class="footer">
+    <p><strong>Lưu ý:</strong> Thông tin trên trang chỉ để tham khảo và học tập, không thay thế lời khuyên của bác sĩ hoặc dược sĩ.</p>
+    <p class="muted">© <span data-year></span> Thuốc</p>
+  </footer>
+  <script src="data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/az.js"></script>
+  <script src="js/groups.js"></script>
+</body>
+</html>

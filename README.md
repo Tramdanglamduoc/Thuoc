@@ -1,5 +1,10 @@
 # Thuốc
 
-Trang tra cứu thuốc bằng tiếng Việt: tên thuốc từ A đến Z, nhóm thuốc và tá dược.
+Cẩm nang thuốc bằng tiếng Việt, lấy cảm hứng từ cách tổ chức của Drugs.com và MedlinePlus.
 
-Trang tĩnh (HTML/CSS/JS), chạy trên GitHub Pages. Muốn thêm thuốc thì sửa `data.js`.
+- `index.html` — trang chủ, tìm kiếm, thuốc phổ biến
+- `danh-sach.html?chu=a` — toàn bộ thuốc theo chữ cái
+- `thuoc.html?id=acetaminophen` — trang chi tiết một thuốc
+- `nhom-thuoc.html`, `ta-duoc.html` — nhóm thuốc và tá dược từ A–Z
+
+Thêm thuốc: sửa `data.js`. Viết trang chi tiết: thêm một mục vào `MONOGRAPHS` trong `monographs.js` (khoá là tên thuốc viết thường, nối bằng dấu gạch ngang).
