@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thuốc — Khám phá ngóc ngách của thuốc</title>
+  <meta name="description" content="Tra cứu tên thuốc từ A đến Z, nhóm thuốc và thành phần không hoạt động.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a href="#" class="logo"><span class="logo-pill"></span>Thuốc</a>
+    <nav>
+      <a href="#tra-cuu">Tra cứu</a>
+      <a href="#nhom-thuoc">Nhóm thuốc</a>
+      <a href="#ta-duoc">Tá dược</a>
+      <a href="about.html">Giới thiệu</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">Cẩm nang thuốc bằng tiếng Việt</p>
+      <h1>Khám phá ngóc ngách của thuốc</h1>
+      <p class="lead">Tra cứu nhanh tên biệt dược, hoạt chất và nhóm điều trị của những loại thuốc phổ biến.</p>
+      <label class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="search" type="search" placeholder="Nhập tên thuốc hoặc hoạt chất…" autocomplete="off">
+      </label>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="capsule c1"></div>
+      <div class="capsule c2"></div>
+      <div class="tablet t1"></div>
+      <div class="tablet t2"></div>
+      <div class="tablet t3"></div>
+    </div>
+  </section>
+
+  <main>
+    <section id="tra-cuu" class="block">
+      <div class="block-head">
+        <h2>Tìm kiếm tên thuốc từ A đến Z</h2>
+        <p id="count" class="muted"></p>
+      </div>
+      <div id="letters" class="letters" role="toolbar" aria-label="Lọc theo chữ cái"></div>
+      <div id="active-filter" class="active-filter" hidden></div>
+      <ul id="drug-grid" class="drug-grid"></ul>
+      <p id="empty" class="empty" hidden>Chưa có thuốc nào khớp. Thử từ khoá khác nhé.</p>
+    </section>
+
+    <section id="nhom-thuoc" class="block alt">
+      <div class="block-head">
+        <h2>Nhóm thuốc</h2>
+        <p class="muted">Một loại thuốc có thể được phân loại theo cấu trúc hoá học của hoạt chất, hoặc theo cách nó được dùng để điều trị một tình trạng cụ thể. Mỗi thuốc có thể thuộc một hoặc nhiều nhóm.</p>
+      </div>
+      <div id="groups" class="groups"></div>
+    </section>
+
+    <section id="ta-duoc" class="block">
+      <div class="block-head">
+        <h2>Thành phần không hoạt động</h2>
+        <p class="muted">Ngoài hoạt chất, viên thuốc còn có tá dược — những chất giúp tạo hình, bảo quản, che vị hoặc điều chỉnh tốc độ giải phóng thuốc. Tá dược thường “trơ” nhưng vẫn đáng chú ý với người dị ứng hoặc không dung nạp (ví dụ lactose, gelatin).</p>
+      </div>
+      <ul id="excipients" class="excipients"></ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p><strong>Lưu ý:</strong> Thông tin trên trang chỉ để tham khảo và học tập, không thay thế lời khuyên của bác sĩ hoặc dược sĩ.</p>
+    <p class="muted">© <span id="year"></span> Thuốc</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
