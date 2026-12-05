@@ -251,6 +251,9 @@ h1, h2 { line-height: 1.2; letter-spacing: -0.02em; margin: 0; }
 .mono article li { margin: 0.3rem 0; }
 .mono .warning { padding: 1.2rem 1.4rem; border-radius: var(--radius); background: #fff4e5; border-left: 5px solid #e8930c; }
 .mono .warning h2 { color: #9a5a00; }
+.reviewed { margin: 0.8rem 0 0; font-size: 0.9rem; color: var(--muted); }
+.mono .sources { padding-top: 1.5rem; border-top: 1px solid var(--line); font-size: 0.95rem; }
+.mono .sources ol { padding-left: 1.2rem; }
 .pending { padding: 1.5rem; border-radius: var(--radius); background: var(--blue-soft); }
 
 .page.wide { max-width: 72rem; }
