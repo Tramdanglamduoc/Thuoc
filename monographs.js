@@ -11,7 +11,6 @@ const SECTIONS = [
   ["qua-lieu", "Trường hợp khẩn cấp / quá liều"],
   ["thong-tin-khac", "Thông tin khác"],
   ["biet-duoc", "Tên biệt dược"],
-  ["nguon", "Nguồn tham khảo"],
 ];
 
 // Each section is a list of paragraphs; a nested array becomes a bullet list.
@@ -76,6 +75,10 @@ const MONOGRAPHS = {
   },
 
   amoxicillin: {
+    reviewed: "2026-12-05",
+    sources: [
+      { title: "Amoxicillin", publisher: "MedlinePlus, Thư viện Y khoa Quốc gia Hoa Kỳ", url: "https://medlineplus.gov/druginfo/meds/a685001.html" },
+    ],
     "canh-bao": [
       "Không dùng amoxicillin nếu bạn từng bị dị ứng với penicillin. Người dị ứng với kháng sinh nhóm cephalosporin (như cephalexin) cũng cần báo bác sĩ trước khi dùng.",
       "Amoxicillin chỉ có tác dụng với vi khuẩn. Thuốc không chữa được cảm lạnh, cúm hay các bệnh do virus khác. Dùng kháng sinh khi không cần thiết làm tăng nguy cơ vi khuẩn kháng thuốc.",
@@ -138,13 +141,13 @@ const MONOGRAPHS = {
       ["Amoxil®", "Clamoxyl®", "Hagimox®"],
       "Lưu ý: Augmentin® và Klamentin® là amoxicillin phối hợp với acid clavulanic, một thuốc khác.",
     ],
-    nguon: [
-      "MedlinePlus (Thư viện Y khoa Quốc gia Hoa Kỳ): Amoxicillin. https://medlineplus.gov/druginfo/meds/a685001.html",
-      "Bộ Y tế. Dược thư Quốc gia Việt Nam, chuyên luận Amoxicilin.",
-    ],
   },
 
   amlodipine: {
+    reviewed: "2026-12-05",
+    sources: [
+      { title: "Amlodipine", publisher: "MedlinePlus, Thư viện Y khoa Quốc gia Hoa Kỳ", url: "https://medlineplus.gov/druginfo/meds/a692044.html" },
+    ],
     "canh-bao": [
       "Đừng tự ý ngưng amlodipine kể cả khi huyết áp đã ổn, vì thuốc chỉ giúp kiểm soát chứ không chữa khỏi bệnh.",
       "Hiếm gặp: khi mới bắt đầu dùng hoặc khi tăng liều, cơn đau thắt ngực có thể nặng hơn. Hãy đi cấp cứu ngay nếu đau ngực tăng lên hoặc không giảm.",
@@ -203,13 +206,13 @@ const MONOGRAPHS = {
     "biet-duoc": [
       ["Norvasc®", "Amlor®", "Amlodipin Stada®"],
     ],
-    nguon: [
-      "MedlinePlus (Thư viện Y khoa Quốc gia Hoa Kỳ): Amlodipine. https://medlineplus.gov/druginfo/meds/a692044.html",
-      "Bộ Y tế. Dược thư Quốc gia Việt Nam, chuyên luận Amlodipin.",
-    ],
   },
 
   metformin: {
+    reviewed: "2026-12-05",
+    sources: [
+      { title: "Metformin", publisher: "MedlinePlus, Thư viện Y khoa Quốc gia Hoa Kỳ", url: "https://medlineplus.gov/druginfo/meds/a696005.html" },
+    ],
     "canh-bao": [
       "Hiếm gặp nhưng nguy hiểm: metformin có thể gây nhiễm toan lactic. Nguy cơ cao hơn ở người có bệnh thận hoặc gan, suy tim, người từ 65 tuổi trở lên, người uống nhiều rượu, hoặc khi sắp chụp chiếu có tiêm thuốc cản quang, phẫu thuật, mất nước nặng.",
       "Ngưng thuốc và đi cấp cứu ngay nếu có: mệt lả hoặc yếu bất thường, đau cơ, thở sâu và nhanh hoặc khó thở, đau bụng, buồn nôn, nôn, chán ăn, chóng mặt, lạnh tay chân, tim đập nhanh hoặc chậm bất thường.",
@@ -266,13 +269,13 @@ const MONOGRAPHS = {
     "biet-duoc": [
       ["Glucophage®", "Glucophage XR®", "Panfor SR®", "Glumeformin®"],
     ],
-    nguon: [
-      "MedlinePlus (Thư viện Y khoa Quốc gia Hoa Kỳ): Metformin. https://medlineplus.gov/druginfo/meds/a696005.html",
-      "Bộ Y tế. Dược thư Quốc gia Việt Nam, chuyên luận Metformin.",
-    ],
   },
 
   atorvastatin: {
+    reviewed: "2026-12-05",
+    sources: [
+      { title: "Atorvastatin", publisher: "MedlinePlus, Thư viện Y khoa Quốc gia Hoa Kỳ", url: "https://medlineplus.gov/druginfo/meds/a600045.html" },
+    ],
     "canh-bao": [
       "Hãy báo bác sĩ ngay nếu bị đau cơ, yếu cơ hoặc căng cơ không rõ nguyên nhân, nhất là khi kèm sốt, mệt mỏi hoặc nước tiểu sẫm màu. Đây có thể là dấu hiệu của tổn thương cơ, hiếm gặp nhưng nghiêm trọng.",
     ],
@@ -335,13 +338,13 @@ const MONOGRAPHS = {
     "biet-duoc": [
       ["Lipitor®", "Atorvastatin Stada®"],
     ],
-    nguon: [
-      "MedlinePlus (Thư viện Y khoa Quốc gia Hoa Kỳ): Atorvastatin. https://medlineplus.gov/druginfo/meds/a600045.html",
-      "Bộ Y tế. Dược thư Quốc gia Việt Nam, chuyên luận Atorvastatin.",
-    ],
   },
 
   omeprazole: {
+    reviewed: "2026-12-05",
+    sources: [
+      { title: "Omeprazole", publisher: "MedlinePlus, Thư viện Y khoa Quốc gia Hoa Kỳ", url: "https://medlineplus.gov/druginfo/meds/a693050.html" },
+    ],
     "canh-bao": [
       "Nếu bạn tự mua omeprazole để trị ợ nóng, không dùng quá 14 ngày liên tục, và không lặp lại đợt 14 ngày quá một lần mỗi 4 tháng khi chưa hỏi bác sĩ. Thuốc không làm hết ợ nóng ngay mà cần 1 đến 4 ngày để có tác dụng đầy đủ. Hãy đi khám nếu khó nuốt, nuốt đau, nôn ra máu, đi ngoài phân đen, sụt cân không rõ lý do, hoặc đau ngực kèm khó thở, vã mồ hôi.",
     ],
@@ -400,13 +403,13 @@ const MONOGRAPHS = {
     "biet-duoc": [
       ["Losec®", "Prilosec®", "Omez®"],
     ],
-    nguon: [
-      "MedlinePlus (Thư viện Y khoa Quốc gia Hoa Kỳ): Omeprazole. https://medlineplus.gov/druginfo/meds/a693050.html",
-      "Bộ Y tế. Dược thư Quốc gia Việt Nam, chuyên luận Omeprazol.",
-    ],
   },
 
   ibuprofen: {
+    reviewed: "2026-12-05",
+    sources: [
+      { title: "Ibuprofen", publisher: "MedlinePlus, Thư viện Y khoa Quốc gia Hoa Kỳ", url: "https://medlineplus.gov/druginfo/meds/a682159.html" },
+    ],
     "canh-bao": [
       "Ibuprofen (trừ khi dùng ngắn ngày theo nhãn) có thể làm tăng nguy cơ nhồi máu cơ tim và đột quỵ, nhất là khi dùng lâu dài, liều cao, hoặc ở người có bệnh tim mạch. Không dùng nếu bạn mới bị nhồi máu cơ tim (trừ khi bác sĩ chỉ định), và không dùng ngay trước hoặc sau phẫu thuật bắc cầu động mạch vành.",
       "Ibuprofen có thể gây loét, chảy máu hoặc thủng dạ dày, ruột, đôi khi không có dấu hiệu báo trước. Nguy cơ cao hơn ở người lớn tuổi, người từng bị loét dạ dày, người uống rượu, hút thuốc, hoặc dùng cùng corticoid, thuốc chống đông, aspirin.",
@@ -467,13 +470,13 @@ const MONOGRAPHS = {
     "biet-duoc": [
       ["Advil®", "Brufen®", "Nurofen®", "Motrin®"],
     ],
-    nguon: [
-      "MedlinePlus (Thư viện Y khoa Quốc gia Hoa Kỳ): Ibuprofen. https://medlineplus.gov/druginfo/meds/a682159.html",
-      "Bộ Y tế. Dược thư Quốc gia Việt Nam, chuyên luận Ibuprofen.",
-    ],
   },
 
   lisinopril: {
+    reviewed: "2026-12-05",
+    sources: [
+      { title: "Lisinopril", publisher: "MedlinePlus, Thư viện Y khoa Quốc gia Hoa Kỳ", url: "https://medlineplus.gov/druginfo/meds/a692051.html" },
+    ],
     "canh-bao": [
       "Không dùng lisinopril khi đang mang thai. Thuốc có thể gây hại nghiêm trọng hoặc tử vong cho thai nhi, nhất là trong 6 tháng cuối thai kỳ. Nếu phát hiện có thai, hãy báo bác sĩ ngay.",
     ],
@@ -533,13 +536,13 @@ const MONOGRAPHS = {
     "biet-duoc": [
       ["Zestril®", "Prinivil®"],
     ],
-    nguon: [
-      "MedlinePlus (Thư viện Y khoa Quốc gia Hoa Kỳ): Lisinopril. https://medlineplus.gov/druginfo/meds/a692051.html",
-      "Bộ Y tế. Dược thư Quốc gia Việt Nam, chuyên luận Lisinopril.",
-    ],
   },
 
   azithromycin: {
+    reviewed: "2026-12-05",
+    sources: [
+      { title: "Azithromycin", publisher: "MedlinePlus, Thư viện Y khoa Quốc gia Hoa Kỳ", url: "https://medlineplus.gov/druginfo/meds/a697037.html" },
+    ],
     "canh-bao": [
       "Azithromycin có thể gây rối loạn nhịp tim (kéo dài khoảng QT), hiếm gặp nhưng có thể nguy hiểm. Nguy cơ cao hơn ở người lớn tuổi, người có bệnh tim, kali hoặc magnesi máu thấp, hoặc đang dùng thuốc chống loạn nhịp.",
       "Azithromycin chỉ có tác dụng với vi khuẩn, không chữa được cảm lạnh, cúm hay các bệnh do virus khác.",
@@ -598,10 +601,6 @@ const MONOGRAPHS = {
     ],
     "biet-duoc": [
       ["Zithromax®", "Azithromycin Stada®"],
-    ],
-    nguon: [
-      "MedlinePlus (Thư viện Y khoa Quốc gia Hoa Kỳ): Azithromycin. https://medlineplus.gov/druginfo/meds/a697037.html",
-      "Bộ Y tế. Dược thư Quốc gia Việt Nam, chuyên luận Azithromycin.",
     ],
   },
 };
