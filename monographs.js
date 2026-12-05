@@ -14,8 +14,16 @@ const SECTIONS = [
 ];
 
 // Each section is a list of paragraphs; a nested array becomes a bullet list.
+// Every monograph should also have:
+//   reviewed: "YYYY-MM-DD" — the date the content was last checked against its sources;
+//   sources: [{ title, publisher, url }] — where the content comes from, shown at the end of the page.
 const MONOGRAPHS = {
   acetaminophen: {
+    reviewed: "2026-12-05",
+    sources: [
+      { title: "Acetaminophen", publisher: "MedlinePlus, Thư viện Y khoa Quốc gia Hoa Kỳ", url: "https://medlineplus.gov/druginfo/meds/a681004.html" },
+      { title: "Paracetamol for adults", publisher: "NHS (Vương quốc Anh)", url: "https://www.nhs.uk/medicines/paracetamol-for-adults/" },
+    ],
     "canh-bao": [
       "Dùng quá liều paracetamol có thể gây tổn thương gan nghiêm trọng, thậm chí tử vong. Nguy cơ cao hơn khi uống nhiều hơn liều tối đa ghi trên nhãn, dùng cùng lúc nhiều sản phẩm có chứa paracetamol, hoặc uống rượu thường xuyên.",
       "Nhiều thuốc cảm, thuốc ho, thuốc giảm đau phối hợp cũng chứa paracetamol. Hãy đọc kỹ thành phần để tránh vô tình dùng gấp đôi.",
