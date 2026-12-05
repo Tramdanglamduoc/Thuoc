@@ -13,7 +13,7 @@ document.getElementById("letters").innerHTML = letterBar({
 function render(query = "") {
   const q = normalize(query);
   const list = q
-    ? DRUGS.filter((d) => normalize(d.name).includes(q) || normalize(d.generic).includes(q))
+    ? DRUGS.filter((d) => drugMatches(d, q))
     : DRUGS.filter((d) => d.popular);
 
   title.textContent = q ? `Kết quả cho “${query}” (${list.length})` : "Thuốc phổ biến";

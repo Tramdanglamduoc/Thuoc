@@ -176,6 +176,7 @@ h1, h2 { line-height: 1.2; letter-spacing: -0.02em; margin: 0; }
 .drug-name { font-weight: 700; font-size: 1.15rem; color: var(--ink); text-decoration: none; }
 .drug-name:hover { color: var(--blue); }
 .drug-generic { color: var(--muted); font-size: 0.9rem; }
+.drug-brands { color: var(--muted); font-size: 0.85rem; }
 .tag {
   align-self: flex-start;
   margin-top: 0.6rem;
