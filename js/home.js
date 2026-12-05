@@ -27,3 +27,14 @@ document.getElementById("search").addEventListener("input", (e) => {
 });
 
 render();
+
+const caption = document.getElementById("lab-caption");
+const defaultCaption = caption.textContent;
+document.querySelectorAll(".station").forEach((s) => {
+  const show = () => (caption.textContent = s.dataset.desc);
+  const hide = () => (caption.textContent = defaultCaption);
+  s.addEventListener("mouseenter", show);
+  s.addEventListener("focus", show);
+  s.addEventListener("mouseleave", hide);
+  s.addEventListener("blur", hide);
+});

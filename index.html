@@ -6,7 +6,7 @@
   <title>Thuốc — Khám phá ngóc ngách của thuốc</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -16,27 +16,44 @@
       <a href="danh-sach.html">Thuốc A–Z</a>
       <a href="nhom-thuoc.html">Nhóm thuốc</a>
       <a href="ta-duoc.html">Tá dược</a>
+      <a href="tim-hieu.html">Góc tìm hiểu</a>
       <a href="about.html">Giới thiệu</a>
     </nav>
   </header>
 
   <section class="hero">
     <div class="hero-text">
-      <p class="eyebrow">Cẩm nang thuốc bằng tiếng Việt</p>
       <h1>Khám phá ngóc ngách của thuốc</h1>
-      <p class="lead">Tra cứu tên biệt dược, hoạt chất, nhóm thuốc và tá dược — viết dễ hiểu cho người Việt.</p>
+      <p class="lead">Tra cứu tên thuốc, hoạt chất và cách dùng, viết bằng tiếng Việt dễ hiểu.</p>
       <label class="search">
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <input id="search" type="search" placeholder="Nhập tên thuốc, hoạt chất hoặc biệt dược…" autocomplete="off">
+        <input id="search" type="search" placeholder="Paracetamol, Panadol, hạ sốt…" autocomplete="off" aria-label="Tìm thuốc theo tên, hoạt chất hoặc biệt dược">
       </label>
     </div>
-    <div class="hero-art" aria-hidden="true">
-      <div class="capsule c1"></div>
-      <div class="capsule c2"></div>
-      <div class="tablet t1"></div>
-      <div class="tablet t2"></div>
-      <div class="tablet t3"></div>
-    </div>
+
+    <nav class="lab" aria-label="Các khu trong trang">
+      <svg class="lab-floor" viewBox="0 0 1600 900" aria-hidden="true" preserveAspectRatio="none">
+        <polygon class="floor" points="800,170 1560,520 800,880 40,520"/>
+        <path class="path" d="M300 560 L640 380 L1000 560 L1260 400"/>
+        <path class="path" d="M640 380 L520 700 M1000 560 L980 760"/>
+      </svg>
+      <a class="station s-tra-cuu" href="danh-sach.html" data-desc="Tìm bất kỳ thuốc nào theo chữ cái đầu.">
+        <span class="label">Thuốc A–Z</span><img src="img/tra-cuu.webp" alt="" width="560" height="517">
+      </a>
+      <a class="station s-nhom-thuoc" href="nhom-thuoc.html" data-desc="Xem những thuốc có cùng công dụng, như kháng sinh hay thuốc tim mạch.">
+        <span class="label">Nhóm thuốc</span><img src="img/nhom-thuoc.webp" alt="" width="312" height="560">
+      </a>
+      <a class="station s-tim-hieu" href="tim-hieu.html" data-desc="Một viên thuốc ra đời thế nào, và đi đâu trong cơ thể bạn.">
+        <span class="label">Góc tìm hiểu</span><img src="img/tim-hieu.webp" alt="" width="560" height="519">
+      </a>
+      <a class="station s-ta-duoc" href="ta-duoc.html" data-desc="Những thành phần “phụ” trong viên thuốc như lactose hay gelatin.">
+        <span class="label">Tá dược</span><img src="img/ta-duoc.webp" alt="" width="453" height="557">
+      </a>
+      <a class="station s-gioi-thieu" href="about.html" data-desc="Chúng mình là ai và nội dung được viết như thế nào.">
+        <span class="label">Giới thiệu</span><img src="img/gioi-thieu.webp" alt="" width="536" height="560">
+      </a>
+    </nav>
+    <p id="lab-caption" class="lab-caption">Chạm vào một khu trong phòng lab để bắt đầu.</p>
   </section>
 
   <main>
@@ -46,30 +63,17 @@
         <p class="muted">Chọn một chữ cái để xem toàn bộ thuốc bắt đầu bằng chữ đó.</p>
       </div>
       <nav id="letters" class="letters" aria-label="Thuốc theo chữ cái"></nav>
-      <h3 id="list-title" class="list-title"></h3>
-      <ul id="drug-grid" class="drug-grid"></ul>
-      <p id="empty" class="empty" hidden>Chưa có thuốc nào khớp. Thử từ khoá khác nhé.</p>
-    </section>
-
-    <section class="block alt">
-      <div class="promo">
-        <a href="nhom-thuoc.html" class="promo-card">
-          <h2>Nhóm thuốc</h2>
-          <p>Một loại thuốc có thể được phân loại theo cấu trúc hoá học của hoạt chất, hoặc theo bệnh mà nó điều trị. Mỗi thuốc có thể thuộc một hoặc nhiều nhóm.</p>
-          <span>Xem nhóm thuốc từ A–Z →</span>
-        </a>
-        <a href="ta-duoc.html" class="promo-card">
-          <h2>Thành phần không hoạt động</h2>
-          <p>Tá dược giúp tạo hình, bảo quản hay che vị thuốc. Chúng thường “trơ” nhưng vẫn quan trọng với người dị ứng hoặc không dung nạp.</p>
-          <span>Xem tá dược từ A–Z →</span>
-        </a>
+      <div class="sheet">
+        <h3 id="list-title" class="list-title"></h3>
+        <ul id="drug-grid" class="drug-grid"></ul>
+        <p id="empty" class="empty" hidden>Chưa có thuốc nào khớp. Thử từ khoá khác nhé.</p>
       </div>
     </section>
   </main>
 
   <footer class="footer">
     <p><strong>Lưu ý:</strong> Thông tin trên trang chỉ để tham khảo và học tập, không thay thế lời khuyên của bác sĩ hoặc dược sĩ.</p>
-    <p class="muted">© <span data-year></span> Thuốc</p>
+    <p class="muted">© <span data-year></span> Thuốc. Minh hoạ: macrovector / Freepik.</p>
   </footer>
   <script src="data.js"></script>
   <script src="js/common.js"></script>
