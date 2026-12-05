@@ -14,6 +14,7 @@ const SECTIONS = [
 ];
 
 // Each section is a list of paragraphs; a nested array becomes a bullet list.
+// "biet-duoc": only list brands with a source showing a Vietnamese SĐK (see docs/biet-duoc-bai-viet.md).
 // Every monograph should also have:
 //   reviewed: "YYYY-MM-DD" — the date the content was last checked against its sources;
 //   sources: [{ title, publisher, url }] — where the content comes from, shown at the end of the page.
@@ -146,7 +147,7 @@ const MONOGRAPHS = {
       "Đừng đưa thuốc của mình cho người khác dùng. Đơn thuốc này chỉ dành cho đợt nhiễm khuẩn hiện tại của bạn.",
     ],
     "biet-duoc": [
-      ["Amoxil®", "Clamoxyl®", "Hagimox®"],
+      ["Clamoxyl®", "Hagimox®", "Ospamox®", "Servamox®"],
       "Lưu ý: Augmentin® và Klamentin® là amoxicillin phối hợp với acid clavulanic, một thuốc khác.",
     ],
   },
@@ -212,7 +213,7 @@ const MONOGRAPHS = {
       "Giữ một danh sách các thuốc bạn đang dùng (kể cả thuốc không kê đơn, vitamin, thực phẩm chức năng) và mang theo mỗi lần đi khám.",
     ],
     "biet-duoc": [
-      ["Norvasc®", "Amlor®", "Amlodipin Stada®"],
+      ["Amlor®", "Amlodipine STADA®"],
     ],
   },
 
@@ -275,7 +276,7 @@ const MONOGRAPHS = {
       "Nên mang theo thẻ hoặc giấy ghi rằng bạn bị đái tháo đường và đang dùng metformin.",
     ],
     "biet-duoc": [
-      ["Glucophage®", "Glucophage XR®", "Panfor SR®", "Glumeformin®"],
+      ["Glucophage®", "Panfor SR®", "Glumeform®"],
     ],
   },
 
@@ -344,7 +345,7 @@ const MONOGRAPHS = {
       "Bác sĩ sẽ cho xét nghiệm mỡ máu và có thể xét nghiệm men gan trước và trong khi điều trị. Hãy đi tái khám đúng hẹn.",
     ],
     "biet-duoc": [
-      ["Lipitor®", "Atorvastatin Stada®"],
+      ["Lipitor®", "Lipistad®"],
     ],
   },
 
@@ -409,7 +410,7 @@ const MONOGRAPHS = {
       "Nếu cần làm xét nghiệm (đặc biệt là xét nghiệm chẩn đoán u thần kinh nội tiết hoặc test vi khuẩn H. pylori), hãy báo cho nhân viên y tế rằng bạn đang dùng omeprazole.",
     ],
     "biet-duoc": [
-      ["Losec®", "Prilosec®", "Omez®"],
+      ["Losec MUPS®", "Omez®", "Omeprazole STADA®"],
     ],
   },
 
@@ -476,7 +477,7 @@ const MONOGRAPHS = {
       "Giữ một danh sách các thuốc bạn đang dùng (kể cả thuốc không kê đơn, vitamin, thực phẩm chức năng) và mang theo mỗi lần đi khám.",
     ],
     "biet-duoc": [
-      ["Advil®", "Brufen®", "Nurofen®", "Motrin®"],
+      ["Brufen®", "Gofen®", "Nurofen®", "Havafen®"],
     ],
   },
 
@@ -542,7 +543,7 @@ const MONOGRAPHS = {
       "Nếu sắp phẫu thuật, kể cả phẫu thuật nha khoa, hãy báo bác sĩ rằng bạn đang dùng lisinopril.",
     ],
     "biet-duoc": [
-      ["Zestril®", "Prinivil®"],
+      ["Zestril®", "Lisinopril Stada®"],
     ],
   },
 
@@ -608,7 +609,7 @@ const MONOGRAPHS = {
       "Đừng đưa thuốc của mình cho người khác dùng. Đơn thuốc này chỉ dành cho đợt nhiễm khuẩn hiện tại của bạn. Nếu vẫn còn triệu chứng sau khi dùng hết thuốc, hãy đi khám lại.",
     ],
     "biet-duoc": [
-      ["Zithromax®", "Azithromycin Stada®"],
+      ["Zithromax®", "Azicine®"],
     ],
   },
 };
