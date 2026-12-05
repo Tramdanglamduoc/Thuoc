@@ -2,9 +2,11 @@ const id = params.get("id");
 const drug = DRUGS.find((d) => slugify(d.name) === id);
 const root = document.getElementById("drug");
 
+const linkify = (s) => s.replace(/https:\/\/[^\s<]+/g, (u) => `<a href="${u}" target="_blank" rel="noopener">${u}</a>`);
+
 function block(item) {
   if (Array.isArray(item)) return `<ul>${item.map((li) => `<li>${esc(li)}</li>`).join("")}</ul>`;
-  return `<p>${esc(item)}</p>`;
+  return `<p>${linkify(esc(item))}</p>`;
 }
 
 if (!drug) {
