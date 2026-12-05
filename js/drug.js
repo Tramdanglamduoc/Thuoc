@@ -27,6 +27,7 @@ if (!drug) {
     <header class="drug-head">
       <h1>${esc(drug.name)}</h1>
       <p class="generic">Hoạt chất: <strong>${esc(drug.generic)}</strong></p>
+      ${drug.brands ? `<p class="generic">Biệt dược tại Việt Nam: ${drug.brands.map(esc).join(", ")}</p>` : ""}
       <a class="tag" href="${groupUrl(drug.group)}">${esc(drug.group)}</a>
     </header>
     <div class="mono ${mono ? "" : "no-toc"}">

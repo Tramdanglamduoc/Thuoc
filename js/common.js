@@ -14,6 +14,9 @@ function letterOf(name) {
   return normalize(c).toUpperCase();
 }
 
+// Search text for a drug: its name, active ingredient and Vietnamese brand names.
+const drugMatches = (d, q) => [d.name, d.generic, ...(d.brands || [])].some((s) => normalize(s).includes(q));
+
 const drugUrl = (d) => `thuoc.html?id=${slugify(d.name)}`;
 const groupUrl = (g) => `nhom-thuoc.html?nhom=${slugify(g)}`;
 
@@ -22,6 +25,7 @@ function drugCard(d) {
     <li class="drug">
       <a class="drug-name" href="${drugUrl(d)}">${esc(d.name)}</a>
       <span class="drug-generic">${esc(d.generic)}</span>
+      ${d.brands ? `<span class="drug-brands">Biệt dược: ${d.brands.map(esc).join(", ")}</span>` : ""}
       <a class="tag" href="${groupUrl(d.group)}">${esc(d.group)}</a>
     </li>`;
 }
