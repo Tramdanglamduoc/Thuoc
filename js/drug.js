@@ -31,13 +31,10 @@ function sectionBody(key, items) {
 function section([key, title], n, items) {
   return `
     <section id="${key}" class="sec sec-${key}">
-      <div class="sec-head">${sectionIcon(key)}<span class="sec-num">${String(n).padStart(2, "0")}</span><h2>${title}</h2></div>
-      ${sectionBody(key, items)}
+      <p class="sec-num">${String(n).padStart(2, "0")}</p>
+      <h2>${title}</h2>
+      ${spotArt(key)}${sectionBody(key, items)}
     </section>`;
-}
-
-function glance(label, value) {
-  return `<div><dt>${label}</dt><dd>${value}</dd></div>`;
 }
 
 if (!drug) {
@@ -65,38 +62,38 @@ if (!drug) {
   const body = mono
     ? sections.map((s, i) => section(s, i + 1, mono[s[0]])).join("") +
       (sources
-        ? `<section id="nguon" class="sec sec-nguon"><div class="sec-head">${sectionIcon("nguon")}<h2>Nguồn tham khảo</h2></div><ol>${sources.map(sourceItem).join("")}</ol></section>`
+        ? `<section id="nguon" class="sec sec-nguon"><h2>Nguồn tham khảo</h2><ol>${sources.map(sourceItem).join("")}</ol></section>`
         : "")
     : `<div class="pending"><h2>Nội dung đang được cập nhật</h2><p>Thông tin chi tiết về ${esc(drug.name)} sẽ sớm có. Trong lúc chờ, hãy đọc kỹ tờ hướng dẫn sử dụng đi kèm thuốc và hỏi bác sĩ hoặc dược sĩ.</p></div>`;
+
+  const facts = [
+    `Hoạt chất <strong>${esc(drug.generic)}</strong>`,
+    drug.brands && `Biệt dược <strong>${drug.brands.map(esc).join(", ")}</strong>`,
+  ].filter(Boolean).map((f) => `<span>${f}</span>`).join("");
 
   root.innerHTML = `
     <div class="progress" aria-hidden="true"><span></span></div>
     <header class="art-hero">
-      <div class="art-hero-text">
-        <nav class="crumbs"><a href="index.html">Trang chủ</a> › <a href="danh-sach.html?chu=${letter.toLowerCase()}">Thuốc: ${letter}</a></nav>
-        <a class="kicker" href="${groupUrl(drug.group)}">${esc(drug.group)}</a>
-        <h1>${esc(drug.name)}</h1>
-        <p class="art-generic">Hoạt chất: <strong>${esc(drug.generic)}</strong></p>
-        ${lead ? `<p class="art-lead">${esc(lead)}</p>` : ""}
-        ${meta ? `<p class="art-meta">${meta}</p>` : ""}
-      </div>
-      ${themeArt(theme)}
+      <nav class="crumbs"><a href="index.html">Trang chủ</a> › <a href="danh-sach.html?chu=${letter.toLowerCase()}">Thuốc: ${letter}</a></nav>
+      <a class="kicker" href="${groupUrl(drug.group)}">${esc(drug.group)}</a>
+      <h1>${esc(drug.name)}</h1>
+      ${lead ? `<p class="art-lead">${esc(lead)}</p>` : ""}
+      <p class="art-facts">${facts}</p>
+      ${meta ? `<p class="art-meta">${meta}</p>` : ""}
     </header>
-    <dl class="glance">
-      ${glance("Nhóm thuốc", `<a href="${groupUrl(drug.group)}">${esc(drug.group)}</a>`)}
-      ${drug.brands ? glance("Biệt dược tại Việt Nam", drug.brands.map(esc).join(", ")) : ""}
-      ${glance("Khẩn cấp", `<a href="tel:115">Gọi 115</a>`)}
-    </dl>
+    <figure class="banner">${themeBanner(theme)}</figure>
     <div class="art-body ${mono ? "" : "no-toc"}">
       ${mono ? `<details class="toc" open><summary>Trong bài này</summary><ol>${toc}</ol></details>` : ""}
       <article class="art-text">${body}</article>
     </div>`;
 
   if (mono) {
+    // the sections are built by this script, so the browser's own jump to #hash happened too early
+    if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
     const bar = root.querySelector(".progress span");
     const links = new Map([...root.querySelectorAll(".toc a")].map((a) => [a.hash.slice(1), a]));
     const tocBox = root.querySelector(".toc");
-    if (matchMedia("(max-width: 900px)").matches) tocBox.open = false;
+    if (matchMedia("(max-width: 1180px)").matches) tocBox.open = false;
 
     addEventListener("scroll", () => {
       const max = document.documentElement.scrollHeight - innerHeight;

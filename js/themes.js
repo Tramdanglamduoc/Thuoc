@@ -65,23 +65,28 @@ const THEMES = {
 const DEFAULT_THEME = { accent: "#1e5e9c", tint: "#d8e8f6", art: THEMES["giam-dau"].art };
 
 const themeFor = (group) => Object.values(THEMES).find((t) => t.groups.includes(group)) || DEFAULT_THEME;
-const themeArt = (t) => `<svg class="art" viewBox="0 0 320 260" aria-hidden="true">${t.art}</svg>`;
+// Wide banner under the title: the family's illustration on a scattered-pill backdrop (one scene, 2–3 colours).
+const PILL_SCATTER = [
+  [70, 70, -30], [180, 270, 20], [330, 60, 60], [640, 290, -50], [790, 80, 15], [880, 250, -20], [520, 40, 80],
+];
+function themeBanner(t) {
+  const pills = PILL_SCATTER.map(([x, y, r], i) =>
+    `<g transform="translate(${x} ${y}) rotate(${r})"><rect class="${i % 2 ? "w s" : "w s2"}" x="-26" y="-11" width="52" height="22" rx="11"/>${i % 3 ? "" : `<path class="a" d="M0 -9h15a9 9 0 0 1 0 18h-15z"/>`}</g>`
+  ).join("");
+  const dots = [[260, 160], [720, 170], [420, 300], [600, 110], [120, 190], [850, 160]]
+    .map(([x, y]) => `<circle class="a" cx="${x}" cy="${y}" r="5"/>`).join("");
+  return `<svg class="banner-art" viewBox="0 0 960 340" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+    <rect class="t" width="960" height="340"/>${pills}${dots}
+    <g transform="translate(334 40) scale(0.96)">${t.art.replace('class="t"', 'class="w"')}</g></svg>`;
+}
 
-// Small line icons for article sections (24×24, drawn with currentColor).
-const SECTION_ICONS = {
-  "canh-bao": "M12 3l10 18H2zM12 10v5M12 18h.01",
-  "cong-dung": "M12 21a9 9 0 1 1 0-18 9 9 0 0 1 0 18zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8z",
-  "cach-dung": "M7 3h10l-1 18H8zM7.5 9h9",
-  "cong-dung-khac": "M12 5v14M5 12h14",
-  "than-trong": "M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM9 12l2 2 4-4",
-  "an-uong": "M6 3v8a2 2 0 0 0 4 0V3M8 11v10M16 3c-2 2-2 7 0 9v9",
-  "quen-lieu": "M12 21a9 9 0 1 1 0-18 9 9 0 0 1 0 18zM12 7v5l3 2",
-  "tac-dung-phu": "M3 12h4l3-7 4 14 3-7h4",
-  "bao-quan": "M3 7l9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10",
-  "qua-lieu": "M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 6a2 2 0 0 1 2-2z",
-  "thong-tin-khac": "M12 21a9 9 0 1 1 0-18 9 9 0 0 1 0 18zM12 11v6M12 7.5h.01",
-  "biet-duoc": "M3 12V4h8l10 10-8 8zM7.5 8.5h.01",
-  nguon: "M5 4h11l3 3v13H5zM9 10h6M9 14h6",
+// Spot illustrations floated beside a section, shared by every article.
+const SPOTS = {
+  "cach-dung": `<rect class="w s" x="40" y="40" width="70" height="110" rx="8"/><path class="t" d="M44 80h62v62a4 4 0 0 1-4 4H48a4 4 0 0 1-4-4z"/><path class="s" d="M40 80h70"/>
+    <circle class="w s" cx="150" cy="120" r="26"/><path class="s" d="M128 120h44"/><circle class="w s" cx="150" cy="50" r="26"/><path class="s" d="M150 36v14l10 7"/>`,
+  "bao-quan": `<rect class="w s" x="30" y="30" width="140" height="130" rx="10"/><path class="s" d="M30 95h140"/>
+    <rect class="t" x="50" y="50" width="26" height="40" rx="5"/><rect class="w s" x="90" y="46" width="30" height="44" rx="6"/><path class="a" d="M90 60h30v12H90z"/>
+    <circle class="a" cx="60" cy="130" r="12"/><rect class="w s" x="90" y="112" width="60" height="30" rx="15"/>`,
+  "tac-dung-phu": `<circle class="t" cx="100" cy="95" r="70"/><path class="s" d="M20 100h40l16-40 22 80 18-50 12 10h52"/>`,
 };
-const sectionIcon = (key) =>
-  `<svg class="sec-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="${SECTION_ICONS[key] || SECTION_ICONS["thong-tin-khac"]}"/></svg>`;
+const spotArt = (key) => (SPOTS[key] ? `<svg class="spot" viewBox="0 0 200 190" aria-hidden="true">${SPOTS[key]}</svg>` : "");
