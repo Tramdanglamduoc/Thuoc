@@ -26,6 +26,8 @@ function sectionBody(key, items) {
   let html = items.map(block).join("");
   // highlighter-pen effect on the single most important sentence of the page
   if (key === "canh-bao") html = html.replace(/^<p>(.*?)<\/p>/, "<p><mark>$1</mark></p>");
+  // Q&A: each paragraph opens with its question, set in bold
+  if (key === "hoi-nhanh") html = html.replace(/<p>(.*?\?)/g, "<p><strong>$1</strong>");
   if (key === "qua-lieu") return html + `<a class="call" href="tel:115">Gọi cấp cứu 115</a>`;
   return html;
 }
