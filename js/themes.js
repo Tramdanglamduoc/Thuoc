@@ -103,15 +103,30 @@ function themeBanner(t) {
 
 // Spot illustrations floated beside a section, shared by every article. They draw themselves in when read.
 const SPOTS = {
+  // a glass of water with a capsule dropping beside it, and a small clock for "when to take it"
   "cach-dung": `<circle class="t" cx="100" cy="98" r="80"/>
-    <rect class="w s" x="44" y="40" width="70" height="112" rx="8"/><path class="t" d="M48 82h62v64a4 4 0 0 1-4 4H52a4 4 0 0 1-4-4z"/><path class="s" d="M44 82h70"/>
-    <g class="float"><circle class="w s" cx="150" cy="124" r="24"/><path class="s" d="M130 124h40"/></g>
-    <circle class="w s" cx="150" cy="54" r="24"/><path class="s" d="M150 40v14l10 7"/>`,
+    <path class="w s" d="M54 66l13 100q1 6 7 6h44q6 0 7-6l13-100z"/>
+    <path class="t" d="M59 100q9-7 18 0t18 0t18 0t18 0l-7.5 64q-1 4-5 4H72q-4 0-5-4z"/>
+    <path class="f" d="M68 80l8 70"/>
+    <g class="float"><circle class="w s" cx="86" cy="138" r="4"/></g><g class="float" style="animation-delay:-2s"><circle class="w s" cx="108" cy="122" r="3"/></g>
+    <g transform="translate(158 54) rotate(40)"><g class="float" style="animation-delay:-1s"><rect class="w s" x="-25" y="-11" width="50" height="22" rx="11"/><path class="a" d="M0 -8.5h14a8.5 8.5 0 0 1 0 17h-14z"/></g></g>
+    <circle class="w s" cx="164" cy="146" r="21"/><path class="s" d="M164 134v12l8 5"/>`,
+  // a medicine cabinet (cross on the door) with a bottle and a box, plus "no heat" and "no damp" signs
   "bao-quan": `<circle class="t" cx="100" cy="98" r="80"/>
-    <rect class="w s" x="36" y="40" width="128" height="118" rx="10"/><path class="s" d="M36 100h128"/>
-    <rect class="a" x="54" y="58" width="24" height="36" rx="5"/><rect class="w s" x="92" y="54" width="30" height="40" rx="6"/>
-    <circle class="a" cx="64" cy="130" r="12"/><rect class="w s" x="94" y="116" width="56" height="28" rx="14"/>`,
+    <rect class="w s" x="30" y="32" width="104" height="136" rx="10"/>
+    <path class="a" d="M76 44h12v10h10v12H88v10H76V66H66V54h10z"/>
+    <path class="s" d="M30 92h104M30 160h104"/>
+    <rect class="a" x="48" y="104" width="22" height="10" rx="3"/><rect class="w s" x="44" y="113" width="30" height="45" rx="7"/>
+    <rect class="w s" x="84" y="122" width="38" height="36" rx="5"/><path class="f" d="M92 136h22M92 146h14"/>
+    <g class="glow"><circle class="w s" cx="168" cy="64" r="20"/><circle class="a" cx="168" cy="64" r="5.5"/><path class="ray" d="M168 53v3M168 72v3M157 64h3M176 64h3M160.5 56.5l2 2M173.5 69.5l2 2M175.5 56.5l-2 2M162.5 69.5l-2 2"/><path class="s" d="M154 50l28 28"/></g>
+    <g class="glow" style="animation-delay:-1.3s"><circle class="w s" cx="168" cy="128" r="20"/><path class="a" d="M168 116c6 7 8 10 8 14a8 8 0 0 1-16 0c0-4 2-7 8-14z"/><path class="s" d="M154 114l28 28"/></g>`,
+  // a person feeling unwell: dizzy swirl, rash dots, and an alert badge
   "tac-dung-phu": `<circle class="t" cx="100" cy="98" r="80"/>
-    <path class="f" d="M16 100h44l16-40 22 80 18-50 12 10h56"/><path class="trace" d="M16 100h44l16-40 22 80 18-50 12 10h56"/>`,
+    <path class="w s" d="M38 170c0-32 24-54 54-54s54 22 54 54z"/>
+    <circle class="w s" cx="92" cy="82" r="30"/>
+    <path class="s" d="M76 80q6 6 12 0M96 80q6 6 12 0M84 98q4-4 8 0t8 0"/>
+    <g transform="translate(56 46)"><g class="glow"><path class="a" d="M0-8l2.5 5.5 5.5 2.5-5.5 2.5-2.5 5.5-2.5-5.5-5.5-2.5 5.5-2.5z"/></g></g><g transform="translate(124 38)"><g class="glow" style="animation-delay:-1.2s"><path class="a" d="M0-6l2 4 4 2-4 2-2 4-2-4-4-2 4-2z"/></g></g>
+    <circle class="a" cx="72" cy="140" r="4"/><circle class="a" cx="86" cy="152" r="4"/><circle class="a" cx="106" cy="142" r="4"/><circle class="a" cx="64" cy="156" r="3.5"/>
+    <g class="glow"><circle class="a" cx="152" cy="54" r="21"/><rect class="w" x="149" y="40" width="6" height="18" rx="3"/><circle class="w" cx="152" cy="65" r="3.5"/></g>`,
 };
 const spotArt = (key) => (SPOTS[key] ? `<svg class="spot" viewBox="0 0 200 196" aria-hidden="true">${SPOTS[key]}</svg>` : "");
