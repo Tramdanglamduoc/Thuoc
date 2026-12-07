@@ -10,6 +10,7 @@ const SECTIONS = [
   ["bao-quan", "Bảo quản và thải bỏ thuốc thế nào?"],
   ["qua-lieu", "Trường hợp khẩn cấp / quá liều"],
   ["thong-tin-khac", "Thông tin khác"],
+  ["hoi-nhanh", "Hỏi nhanh"],
   ["biet-duoc", "Tên biệt dược"],
 ];
 
@@ -20,63 +21,76 @@ const SECTIONS = [
 //   sources: [{ title, publisher, url }] — where the content comes from, shown at the end of the page.
 const MONOGRAPHS = {
   acetaminophen: {
-    reviewed: "2026-12-05",
+    reviewed: "2026-12-07",
     sources: [
       { title: "Acetaminophen", publisher: "MedlinePlus, Thư viện Y khoa Quốc gia Hoa Kỳ", url: "https://medlineplus.gov/druginfo/meds/a681004.html" },
       { title: "Paracetamol for adults", publisher: "NHS (Vương quốc Anh)", url: "https://www.nhs.uk/medicines/paracetamol-for-adults/" },
+      { title: "Paracetamol for children", publisher: "NHS (Vương quốc Anh)", url: "https://www.nhs.uk/medicines/paracetamol-for-children/" },
     ],
     "canh-bao": [
-      "Dùng quá liều paracetamol có thể gây tổn thương gan nghiêm trọng, thậm chí tử vong. Nguy cơ cao hơn khi uống nhiều hơn liều tối đa ghi trên nhãn, dùng cùng lúc nhiều sản phẩm có chứa paracetamol, hoặc uống rượu thường xuyên.",
-      "Nhiều thuốc cảm, thuốc ho, thuốc giảm đau phối hợp cũng chứa paracetamol. Hãy đọc kỹ thành phần để tránh vô tình dùng gấp đôi.",
+      "Paracetamol an toàn khi dùng đúng liều, nhưng uống quá liều có thể làm hỏng gan, thậm chí gây tử vong. Điều đáng sợ là quá liều thường xảy ra một cách vô tình.",
+      "Chuyện hay gặp nhất: đang uống viên hạ sốt, thấy nghẹt mũi lại uống thêm gói thuốc cảm, mà gói thuốc cảm đó cũng có paracetamol. Trước khi uống thêm bất kỳ thuốc cảm, thuốc ho, thuốc giảm đau nào, hãy lật vỏ hộp xem thành phần có chữ “paracetamol” hay “acetaminophen” không.",
     ],
     "cong-dung": [
-      "Paracetamol (acetaminophen) dùng để giảm đau nhẹ đến vừa như đau đầu, đau cơ, đau răng, đau bụng kinh, đau do cảm lạnh, và để hạ sốt.",
-      "Thuốc thuộc nhóm giảm đau – hạ sốt. Khác với ibuprofen hay naproxen, paracetamol hầu như không có tác dụng chống viêm.",
+      "Paracetamol (người Mỹ gọi là acetaminophen) là thuốc giảm đau, hạ sốt quen thuộc nhất trong tủ thuốc gia đình. Thuốc dùng cho các cơn đau nhẹ đến vừa như nhức đầu, đau răng, đau mỏi cơ, đau bụng kinh, đau người khi cảm cúm, và để hạ sốt.",
+      "Hãy hình dung paracetamol như người “hạ âm lượng” tín hiệu đau và hạ nhiệt độ cơ thể đang bị đẩy lên khi sốt. Thuốc giúp bạn dễ chịu hơn, nhưng không chữa nguyên nhân gây đau hay gây sốt.",
+      "Khác với ibuprofen hay naproxen, paracetamol gần như không chống viêm. Bù lại, thuốc ít gây đau dạ dày hơn, nên thường là lựa chọn đầu tiên cho nhiều người.",
     ],
     "cach-dung": [
-      "Paracetamol có nhiều dạng: viên nén, viên sủi, viên nhai, siro, gói bột và viên đặt hậu môn. Một số dạng giải phóng kéo dài phải nuốt nguyên viên, không bẻ hay nhai.",
-      "Dùng đúng liều và khoảng cách giữa các liều theo nhãn thuốc hoặc theo hướng dẫn của bác sĩ, dược sĩ. Với trẻ em, liều tính theo cân nặng và tuổi, nên dùng dụng cụ đo đi kèm sản phẩm.",
-      "Ngưng thuốc và hỏi bác sĩ nếu đau kéo dài quá vài ngày, sốt không giảm, hoặc xuất hiện triệu chứng mới.",
+      "Ở nhà thuốc bạn sẽ gặp đủ dạng: viên nén, viên sủi, viên nhai, gói bột, siro cho trẻ và viên đặt hậu môn. Dạng nào thì thành phần chính vẫn là paracetamol, chỉ khác cách đưa vào người.",
+      "Với người lớn khỏe mạnh, mức thường dùng là 1–2 viên 500 mg mỗi lần, mỗi lần cách nhau ít nhất 4 giờ, và không quá 8 viên (tức 4 g) trong 24 giờ. Người nặng dưới 50 kg, người có bệnh gan hoặc hay uống rượu có thể cần liều thấp hơn, hãy hỏi bác sĩ hoặc dược sĩ.",
+      "Với trẻ em, liều tính theo cân nặng và tuổi, không phải theo “nửa viên của người lớn”. Hãy đo bằng xi lanh hoặc cốc chia vạch đi kèm hộp siro, đừng dùng muỗng ăn cơm vì mỗi cái mỗi khác.",
+      "Thuốc thường bắt đầu có tác dụng sau khoảng 30 phút đến 1 giờ. Nếu chưa thấy đỡ, đừng vội uống thêm, hãy đợi đủ khoảng cách giữa hai liều.",
+      "Ngưng thuốc và đi khám nếu đau kéo dài hơn vài ngày, sốt không giảm sau khoảng 3 ngày, hoặc có triệu chứng mới. Trẻ dưới 3 tháng tuổi bị sốt thì nên đưa đi khám ngay, không tự cho uống thuốc.",
     ],
     "cong-dung-khac": [
-      "Thuốc đôi khi được bác sĩ chỉ định cho những mục đích khác. Hãy hỏi bác sĩ hoặc dược sĩ để biết thêm.",
+      "Đôi khi bác sĩ dùng paracetamol cho những mục đích khác ngoài các trường hợp kể trên. Nếu được kê đơn mà chưa rõ lý do, cứ hỏi lại bác sĩ hoặc dược sĩ.",
     ],
     "than-trong": [
-      "Trước khi dùng paracetamol, hãy báo cho bác sĩ hoặc dược sĩ nếu bạn:",
+      "Trước khi dùng, hãy nói với bác sĩ hoặc dược sĩ nếu bạn:",
       [
-        "từng dị ứng với paracetamol hoặc bất kỳ thành phần nào của thuốc;",
-        "đang dùng thuốc khác, đặc biệt là thuốc chống đông (như warfarin), thuốc chống động kinh, hoặc các sản phẩm khác có chứa paracetamol;",
-        "có bệnh gan, nghiện rượu hoặc thường uống từ ba ly rượu trở lên mỗi ngày;",
-        "đang mang thai, dự định mang thai hoặc đang cho con bú.",
+        "từng bị dị ứng với paracetamol hoặc thành phần nào đó của thuốc;",
+        "đang dùng thuốc khác, nhất là thuốc chống đông máu (như warfarin), thuốc chống động kinh, hoặc bất kỳ sản phẩm nào khác có paracetamol;",
+        "có bệnh gan, nghiện rượu, hoặc thường uống từ ba ly rượu bia trở lên mỗi ngày;",
+        "đang ăn kiêng muối: viên sủi chứa khá nhiều muối (natri), nên chọn dạng viên thường;",
+        "đang mang thai hoặc cho con bú. Paracetamol thường là thuốc giảm đau được chọn đầu tiên khi mang thai, nhưng vẫn nên dùng liều thấp nhất, thời gian ngắn nhất.",
       ],
-      "Hiếm gặp nhưng nghiêm trọng: paracetamol có thể gây phản ứng da nặng. Ngưng thuốc và đi khám ngay nếu da đỏ, phồng rộp hoặc bong tróc.",
+      "Hiếm gặp nhưng nguy hiểm: paracetamol có thể gây phản ứng da nặng. Nếu da đỏ lên, phồng rộp hoặc bong tróc, ngưng thuốc và đi khám ngay.",
     ],
     "an-uong": [
-      "Hạn chế rượu bia trong thời gian dùng thuốc vì làm tăng nguy cơ tổn thương gan. Ngoài ra không cần chế độ ăn đặc biệt.",
+      "Không cần kiêng món gì đặc biệt. Bạn uống thuốc lúc đói hay lúc no đều được.",
+      "Về rượu bia: một vài ly thỉnh thoảng thì thường không sao nếu bạn dùng đúng liều. Nhưng nếu nhậu nhiều hoặc uống thường xuyên, gan đã phải làm việc vất vả, cộng thêm paracetamol sẽ dễ quá tải hơn, hãy hỏi bác sĩ trước.",
     ],
     "quen-lieu": [
-      "Paracetamol thường được dùng khi cần. Nếu bạn dùng theo lịch và quên một liều, hãy uống khi nhớ ra; nếu đã gần đến liều kế tiếp thì bỏ qua liều đã quên. Không uống gấp đôi để bù.",
+      "Paracetamol thường chỉ dùng khi cần, nên ít khi có chuyện “quên liều”. Nếu bạn đang uống theo giờ và lỡ quên, hãy uống khi nhớ ra, miễn là đã cách liều trước ít nhất 4 giờ. Đừng bao giờ uống gấp đôi để bù.",
     ],
     "tac-dung-phu": [
-      "Ở liều khuyến cáo, paracetamol thường dung nạp tốt. Hãy đi khám ngay nếu gặp:",
+      "Ở liều đúng, đa số người dùng không gặp vấn đề gì. Hiếm khi có phản ứng nặng; hãy đi khám ngay nếu thấy:",
       [
-        "phát ban, nổi mề đay, ngứa, sưng mặt, môi, lưỡi hoặc họng;",
+        "nổi mẩn, mề đay, ngứa, sưng mặt, môi, lưỡi hoặc họng;",
         "khó thở, khó nuốt;",
-        "da hoặc mắt vàng, nước tiểu sẫm màu, đau vùng bụng trên bên phải;",
+        "vàng da, vàng mắt, nước tiểu sẫm màu, đau vùng bụng trên bên phải;",
         "da đỏ, phồng rộp hoặc bong tróc.",
       ],
     ],
     "bao-quan": [
-      "Giữ thuốc trong bao bì gốc, đậy kín, để xa tầm tay trẻ em, ở nhiệt độ phòng, tránh ẩm và nóng (không cất trong phòng tắm).",
-      "Không vứt thuốc thừa vào bồn cầu. Hãy hỏi nhà thuốc hoặc cơ sở y tế về cách thải bỏ phù hợp.",
+      "Cất thuốc trong vỏ hộp gốc, đậy kín, ở nơi khô mát và xa tầm tay trẻ em. Đừng để trong phòng tắm vì hơi nóng ẩm làm thuốc nhanh hỏng. Siro cho trẻ có vị ngọt, nên càng phải cất kỹ để bé không tự lấy uống.",
+      "Thuốc thừa hoặc hết hạn thì không đổ xuống bồn cầu. Hỏi nhà thuốc hoặc trạm y tế gần nhà về cách bỏ thuốc an toàn.",
     ],
     "qua-lieu": [
-      "Nếu nghi ngờ quá liều, hãy gọi cấp cứu 115 hoặc đến cơ sở y tế gần nhất ngay, kể cả khi chưa có triệu chứng. Dấu hiệu tổn thương gan có thể xuất hiện muộn sau một đến vài ngày, trong khi điều trị càng sớm càng hiệu quả.",
-      "Triệu chứng có thể gặp: buồn nôn, nôn, chán ăn, vã mồ hôi, mệt mỏi, đau bụng trên bên phải, vàng da vàng mắt, nước tiểu sẫm màu.",
+      "Gan xử lý paracetamol giống một nhà máy có đội dọn rác: mỗi liều thuốc sinh ra một ít chất độc, và đội dọn rác sẽ dọn sạch. Khi uống quá nhiều, đội dọn rác không làm xuể, chất độc tích lại và phá hỏng gan.",
+      "Vì vậy, nếu nghĩ mình hoặc người nhà đã uống quá liều, hãy gọi 115 hoặc đến bệnh viện ngay, kể cả khi đang thấy bình thường. Dấu hiệu hỏng gan thường chỉ lộ ra sau một đến vài ngày, trong khi thuốc giải hiệu quả nhất nếu được dùng sớm trong vài giờ đầu. Nhớ mang theo vỏ thuốc.",
+      "Triệu chứng có thể gặp: buồn nôn, nôn, chán ăn, vã mồ hôi, mệt lả, đau bụng trên bên phải, vàng da, vàng mắt, nước tiểu sẫm màu.",
     ],
     "thong-tin-khac": [
-      "Nếu cần làm xét nghiệm, hãy báo cho nhân viên y tế rằng bạn đang dùng paracetamol.",
-      "Giữ một danh sách các thuốc bạn đang dùng (kể cả thuốc không kê đơn, vitamin, thực phẩm chức năng) và mang theo mỗi lần đi khám.",
+      "Nếu phải làm xét nghiệm, hãy báo cho nhân viên y tế là bạn đang dùng paracetamol.",
+      "Nên giữ một danh sách các thuốc mình đang dùng, kể cả thuốc mua không cần đơn, vitamin và thực phẩm chức năng, rồi mang theo mỗi lần đi khám.",
+    ],
+    "hoi-nhanh": [
+      "Sốt bao nhiêu độ thì nên uống? Không có một con số cố định. Thuốc dùng để giúp người bệnh dễ chịu hơn, nên khi sốt làm bạn hoặc bé mệt, khó ngủ, quấy khóc thì có thể dùng. Sốt nhẹ mà vẫn ăn chơi bình thường thì chưa cần vội.",
+      "Uống rồi mà vẫn còn sốt thì sao? Paracetamol thường hạ được khoảng một đến hai độ, không phải lúc nào cũng về hẳn bình thường. Đừng uống thêm khi chưa đủ 4 giờ; có thể lau mát, mặc đồ thoáng, uống nhiều nước.",
+      "Có thể uống chung với ibuprofen không? Hai thuốc thuộc hai nhóm khác nhau nên đôi khi bác sĩ cho dùng cùng hoặc xen kẽ. Tuy vậy, cách này dễ nhầm liều, nhất là với trẻ, nên chỉ làm khi đã hỏi bác sĩ hoặc dược sĩ.",
+      "Viên sủi có mạnh hơn viên thường không? Không. Cùng 500 mg thì tác dụng như nhau; viên sủi chỉ dễ uống hơn và có thể ngấm nhanh hơn một chút, nhưng chứa nhiều muối hơn.",
     ],
     "biet-duoc": [
       ["Panadol®", "Efferalgan®", "Hapacol®", "Tylenol®"],
