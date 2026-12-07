@@ -23,7 +23,9 @@ const words = (v) => (Array.isArray(v) ? v.map(words).reduce((a, b) => a + b, 0)
 
 function sectionBody(key, items) {
   if (key === "biet-duoc") return `<ul class="brand-list">${items.flat().map((b) => `<li>${esc(b)}</li>`).join("")}</ul>`;
-  const html = items.map(block).join("");
+  let html = items.map(block).join("");
+  // highlighter-pen effect on the single most important sentence of the page
+  if (key === "canh-bao") html = html.replace(/^<p>(.*?)<\/p>/, "<p><mark>$1</mark></p>");
   if (key === "qua-lieu") return html + `<a class="call" href="tel:115">Gọi cấp cứu 115</a>`;
   return html;
 }
@@ -86,6 +88,22 @@ if (!drug) {
       ${mono ? `<details class="toc" open><summary>Trong bài này</summary><ol>${toc}</ol></details>` : ""}
       <article class="art-text">${body}</article>
     </div>`;
+
+  // Motion: outlines draw themselves in, sections rise into view. Skipped for people who ask for less motion.
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    root.classList.add("motion");
+    root.querySelectorAll(".s, .trace").forEach((el) => el.setAttribute("pathLength", "1"));
+    // Checked on every scroll (not IntersectionObserver): a section the reader has reached or jumped past
+    // must never stay hidden, even if the browser throttled callbacks.
+    const pending = [...root.querySelectorAll(".sec")];
+    const reveal = () => {
+      for (let i = pending.length - 1; i >= 0; i--) {
+        if (pending[i].getBoundingClientRect().top < innerHeight * 0.88) pending.splice(i, 1)[0].classList.add("in");
+      }
+    };
+    addEventListener("scroll", reveal, { passive: true });
+    reveal();
+  }
 
   if (mono) {
     // the sections are built by this script, so the browser's own jump to #hash happened too early
