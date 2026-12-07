@@ -18,6 +18,10 @@ document.getElementById("letters").innerHTML = letterBar({
 const list = DRUGS.filter((d) => letterOf(d.name) === letter).sort(byName);
 document.getElementById("intro").textContent = `${list.length} thuốc bắt đầu bằng chữ “${label}”.`;
 document.getElementById("drug-list").innerHTML = list
-  .map((d) => `<li><a href="${drugUrl(d)}">${esc(d.name)}</a> <span>${esc(d.generic)}</span></li>`)
+  .map((d) => {
+    // the generic is worth showing only when it differs from the name (brand names, combinations)
+    const gen = d.generic.toLowerCase() === d.name.toLowerCase() ? "" : `${esc(d.generic)} · `;
+    return `<li><a href="${drugUrl(d)}">${esc(d.name)}</a> <span>${gen}<a href="${groupUrl(d.group)}">${esc(d.group)}</a></span></li>`;
+  })
   .join("");
 document.getElementById("empty").hidden = list.length > 0;
