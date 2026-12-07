@@ -92,7 +92,7 @@ if (!drug) {
   // Motion: outlines draw themselves in, sections rise into view. Skipped for people who ask for less motion.
   if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
     root.classList.add("motion");
-    root.querySelectorAll(".s, .trace").forEach((el) => el.setAttribute("pathLength", "1"));
+    root.querySelectorAll(".s, .s2, .trace").forEach((el) => el.setAttribute("pathLength", "1"));
     // Checked on every scroll (not IntersectionObserver): a section the reader has reached or jumped past
     // must never stay hidden, even if the browser throttled callbacks.
     const pending = [...root.querySelectorAll(".sec")];

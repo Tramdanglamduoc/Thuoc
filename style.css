@@ -317,6 +317,7 @@ a { color: var(--clinic); text-underline-offset: 3px; }
 .banner-art .w, .spot .w { fill: #fff; }
 
 .banner-art .f, .spot .f { fill: none; stroke: color-mix(in srgb, var(--accent) 30%, #fff); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+.spot .ray { fill: none; stroke: var(--accent); stroke-width: 2.5; stroke-linecap: round; }
 .banner-art .trace, .spot .trace { fill: none; stroke: var(--accent); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
 
 /* dotted "graph paper" behind the title, fading out downwards */
