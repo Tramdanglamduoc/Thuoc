@@ -7,7 +7,7 @@
 const THEMES = {
   "giam-dau": {
     accent: "#c4572f", tint: "#fbe6dc",
-    groups: ["Giảm đau, hạ sốt", "Giảm đau opioid", "Đau nửa đầu", "Giãn cơ"],
+    groups: ["Giảm đau, hạ sốt", "Giảm đau opioid", "Đau nửa đầu", "Giãn cơ", "Cơ xương khớp"],
     art: `<circle class="t" cx="160" cy="130" r="118"/>
       <path class="f" d="M40 46q12-12 24 0t24 0M232 34q12-12 24 0t24 0"/>
       <path class="trace" d="M40 46q12-12 24 0t24 0M232 34q12-12 24 0t24 0"/>
@@ -20,7 +20,7 @@ const THEMES = {
   },
   "khang-sinh": {
     accent: "#2c7d55", tint: "#dcf1e5",
-    groups: ["Kháng sinh"],
+    groups: ["Kháng sinh", "Kháng virus", "Kháng nấm", "Ký sinh trùng, sốt rét"],
     art: `<circle class="t" cx="160" cy="130" r="118"/>
       <g transform="rotate(-18 112 92)"><g class="wiggle"><rect class="w s" x="62" y="70" width="100" height="44" rx="22"/>
         <path class="s" d="M62 92c-14 0-14-18-30-18M162 92c14 0 14 18 30 18"/><circle class="a" cx="92" cy="92" r="6"/><circle class="a" cx="128" cy="88" r="5"/></g></g>
@@ -31,7 +31,7 @@ const THEMES = {
   },
   "tim-mach": {
     accent: "#bd3a48", tint: "#fadfe2",
-    groups: ["Tim mạch"],
+    groups: ["Tim mạch", "Máu, chống đông"],
     art: `<circle class="t" cx="160" cy="130" r="118"/>
       <g class="beat"><path class="w s" d="M160 222C60 158 64 60 124 64c22 2 34 18 36 36 2-18 14-34 36-36 60-4 64 94-36 158z"/>
         <path class="t" d="M104 98c4-14 16-20 26-18"/></g>
@@ -42,7 +42,7 @@ const THEMES = {
   },
   "chuyen-hoa": {
     accent: "#6a4bb5", tint: "#e8e1f7",
-    groups: ["Đái tháo đường", "Nội tiết, tránh thai"],
+    groups: ["Đái tháo đường", "Nội tiết, tránh thai", "Vitamin, khoáng chất", "Bệnh chuyển hoá", "Giảm cân"],
     art: `<circle class="t" cx="160" cy="130" r="118"/>
       <g class="float"><path class="w s" d="M118 40c36 48 60 80 60 116a60 60 0 0 1-120 0c0-36 24-68 60-116z"/>
         <path class="t" d="M86 166a32 32 0 0 0 30 30"/></g>
@@ -52,7 +52,7 @@ const THEMES = {
   },
   "than-kinh": {
     accent: "#3b4fae", tint: "#e0e5f8",
-    groups: ["Chống trầm cảm", "Thần kinh", "An thần, giải lo âu", "Giấc ngủ", "Chống loạn thần", "Kích thích thần kinh trung ương", "Điều trị nghiện opioid"],
+    groups: ["Chống trầm cảm", "Thần kinh", "An thần, giải lo âu", "Giấc ngủ", "Chống loạn thần", "Kích thích thần kinh trung ương", "Điều trị nghiện opioid", "Cai thuốc lá", "Gây mê, gây tê"],
     art: `<circle class="t" cx="160" cy="130" r="118"/>
       <path class="f" d="M74 88L150 64L240 94L206 176L118 194L74 88M150 64L160 130L206 176M160 130L118 194M160 130L240 94M74 88L160 130"/>
       <path class="trace" d="M74 88L160 130L206 176M150 64L160 130L118 194M240 94L160 130"/>
@@ -71,7 +71,7 @@ const THEMES = {
   },
   "mien-dich": {
     accent: "#16807d", tint: "#d8f0ee",
-    groups: ["Miễn dịch, sinh học", "Ung thư", "Dị ứng", "Hô hấp"],
+    groups: ["Miễn dịch, sinh học", "Ung thư", "Dị ứng", "Hô hấp", "Vắc xin", "Da liễu", "Mắt, tai", "Liệu pháp gen, tế bào"],
     art: `<circle class="t" cx="160" cy="130" r="118"/>
       <g class="float"><path class="s" d="M104 206v-60l-32-40M104 146l32-40"/><circle class="a" cx="72" cy="106" r="11"/><circle class="a" cx="136" cy="106" r="11"/></g>
       <g class="float" style="animation-delay:-2s"><path class="s" d="M220 96V56l-22-26M220 56l22-26"/><circle class="a" cx="198" cy="30" r="8"/><circle class="a" cx="242" cy="30" r="8"/></g>

@@ -66,7 +66,7 @@ if (!drug) {
       (sources
         ? `<section id="nguon" class="sec sec-nguon"><h2>Nguồn tham khảo</h2><ol>${sources.map(sourceItem).join("")}</ol></section>`
         : "")
-    : `<div class="pending"><h2>Nội dung đang được cập nhật</h2><p>Thông tin chi tiết về ${esc(drug.name)} sẽ sớm có. Trong lúc chờ, hãy đọc kỹ tờ hướng dẫn sử dụng đi kèm thuốc và hỏi bác sĩ hoặc dược sĩ.</p></div>`;
+    : `<div class="pending"><h2>Nội dung đang được cập nhật</h2><p>Thông tin chi tiết về ${esc(drug.name)} sẽ sớm có. Trong lúc chờ, hãy đọc kỹ tờ hướng dẫn sử dụng đi kèm thuốc và hỏi bác sĩ hoặc dược sĩ.</p>${drug.mp ? `<p>Đọc trước bản tiếng Anh: <a href="https://medlineplus.gov/druginfo/meds/${drug.mp}.html" target="_blank" rel="noopener">${esc(drug.name)} trên MedlinePlus</a>.</p>` : ""}</div>`;
 
   const facts = [
     `Hoạt chất <strong>${esc(drug.generic)}</strong>`,

@@ -16,8 +16,13 @@ function render(query = "") {
     ? DRUGS.filter((d) => drugMatches(d, q))
     : DRUGS.filter((d) => d.popular);
 
-  title.textContent = q ? `Kết quả cho “${query}” (${list.length})` : "Thuốc phổ biến";
-  grid.innerHTML = list.sort(byName).map(drugCard).join("");
+  // names that start with the query first; cap the cards since the A–Z list now has ~1,800 drugs
+  const starts = (d) => (normalize(d.name).startsWith(q) ? 0 : 1);
+  const shown = list.sort((a, b) => starts(a) - starts(b) || byName(a, b)).slice(0, 60);
+  title.textContent = q
+    ? `Kết quả cho “${query}” (${list.length}${list.length > shown.length ? `, hiện ${shown.length} kết quả đầu` : ""})`
+    : "Thuốc phổ biến";
+  grid.innerHTML = shown.map(drugCard).join("");
   empty.hidden = list.length > 0;
 }
 
