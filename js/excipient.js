@@ -8,6 +8,7 @@ const EXC_SECTIONS = [
   ["hoi-nhanh", "Hỏi nhanh"],
 ];
 const HANDBOOK = "Handbook of Pharmaceutical Excipients, ấn bản 6 (Rowe, Sheskey, Quinn; Pharmaceutical Press, 2009)";
+const VN_BOOK = "Hoàng Ngọc Hùng, Vũ Chu Hùng. Tá dược và chất phụ gia dùng trong dược phẩm, mỹ phẩm và thực phẩm. NXB Y học, 2021";
 
 const exId = params.get("id");
 const ex = EXCIPIENTS.find((e) => slugify(e.name) === exId);
@@ -35,7 +36,7 @@ if (!ex) {
         if (k === "hoi-nhanh") html = html.replace(/<p>(.*?\?)/g, "<p><strong>$1</strong>");
         return `<section id="${k}" class="sec sec-${k}"><p class="sec-num">${String(i + 1).padStart(2, "0")}</p><h2>${title}</h2>${html}</section>`;
       }).join("") +
-      `<section id="nguon" class="sec sec-nguon"><h2>Nguồn tham khảo</h2><ol><li>${HANDBOOK}, chuyên luận “${esc(ex.en)}”${art.page ? `, tr. ${art.page}` : ""}.</li></ol></section>`
+      `<section id="nguon" class="sec sec-nguon"><h2>Nguồn tham khảo</h2><ol><li>${HANDBOOK}, chuyên luận “${esc(ex.en)}”${art.page ? `, tr. ${art.page}` : ""}.</li>${art.vnPage ? `<li>${VN_BOOK}, tr. ${art.vnPage}.</li>` : ""}</ol></section>`
     : `<div class="pending"><h2>Nội dung đang được cập nhật</h2><p>Bài viết về ${esc(ex.name)} sẽ sớm có.</p></div>`;
   const toc = [...sections, ...(art ? [["nguon", "Nguồn tham khảo"]] : [])].map(([k, t]) => `<li><a href="#${k}">${t}</a></li>`).join("");
 
