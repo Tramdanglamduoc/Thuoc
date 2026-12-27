@@ -367,3 +367,9 @@ Lý do: tránh mâu thuẫn với câu “da đỏ lên, ngưng thuốc” ở t
 - Nguồn: Nhãn FDA doxycycline hyclate (DailyMed), Warnings, https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c4aae81f-0219-450f-aa60-953964f74172
   > treatment should be discontinued at the first evidence of skin erythema
 
+
+
+## Bổ sung: hướng dẫn của Bộ Y tế
+
+- cach-dung, thêm: “Hướng dẫn sốt rét năm 2021 của Bộ Y tế chỉ nói đến người tham gia chống dịch: uống 100 mg mỗi ngày, bắt đầu 2 ngày trước khi vào vùng dịch và uống tiếp 14 ngày sau khi ra; hướng dẫn này không ghi được dùng tối đa bao lâu.” Nguồn: QĐ 4922/QĐ-BYT, mục 6.2.2: “Có thể sử dụng Doxycycline, liều 100mg/ngày, uống trước khi vào vùng dịch 2 ngày, uống hàng ngày trong thời gian ở vùng dịch và duy trì 14 ngày sau khi ra khỏi vùng dịch.”
+- Quyết định 3377/QĐ-BYT (2023) đã đọc hết 23 trang: chỉ có doxycyclin để điều trị cùng quinin, không có dự phòng.
