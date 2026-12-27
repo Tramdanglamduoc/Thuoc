@@ -1,3 +1,5 @@
+> **Cập nhật 27/12/2026:** file này là bản ghi lần soát đầu. Sau đó có bên độc lập soát lại, một số nhận định ở đây đã được sửa. Cách ghi hiện tại trong bài và trích dẫn nguồn: [cephalexin-thay-doi-2026-12-27.md](cephalexin-thay-doi-2026-12-27.md).
+
 # Cephalexin: chỗ quốc tế và Dược thư khác nhau (bài theo nguồn quốc tế)
 
 | Nội dung | Quốc tế | Dược thư 2018 | Bài viết theo |

@@ -15,7 +15,9 @@ function viDate(iso) {
 
 function sourceItem(s) {
   const pub = s.publisher ? ` <span class="muted">— ${esc(s.publisher)}</span>` : "";
-  return `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>${pub}</li>`;
+  // printed books have no url
+  const title = s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>` : esc(s.title);
+  return `<li>${title}${pub}</li>`;
 }
 
 const firstSentence = (s) => (s.match(/^.*?[.!?](\s|$)/) || [s])[0].trim();

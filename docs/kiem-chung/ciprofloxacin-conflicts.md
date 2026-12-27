@@ -1,3 +1,5 @@
+> **Cập nhật 27/12/2026:** file này là bản ghi lần soát đầu. Sau đó có bên độc lập soát lại, một số nhận định ở đây đã được sửa. Cách ghi hiện tại trong bài và trích dẫn nguồn: [ciprofloxacin-thay-doi-2026-12-27.md](ciprofloxacin-thay-doi-2026-12-27.md).
+
 # Ciprofloxacin: mâu thuẫn giữa nguồn quốc tế và Dược thư
 
 | Nội dung | Nguồn quốc tế | Dược thư 2018 | Cách xử lý |
