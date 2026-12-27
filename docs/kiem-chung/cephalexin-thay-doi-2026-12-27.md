@@ -222,3 +222,28 @@ Lý do: Mâu thuẫn với canh-bao (không dùng nếu từng sốc phản vệ
 
 Nguồn:
 - “Không dùng cephalosporin cho người bệnh có tiền sử sốc phản vệ do penicilin” (Dược thư Quốc gia Việt Nam 2018, Cefalexin, tr.335)
+
+
+## Bổ sung từ tờ hướng dẫn thuốc trong nước (27/12/2026)
+
+Cả ba tờ đều là dạng viên, không có số ngày dùng của hỗn dịch đã pha. Chưa đối chiếu được với Cục Quản lý Dược vì trang tra cứu không truy cập được.
+
+- **canh-bao**
+  - Cũ: nhãn FDA (Mỹ) và Dược thư Quốc gia Việt Nam đều ghi chống chỉ định, vì có thể dị ứng nặng, kể cả sốc phản vệ.
+  - Mới: nhãn FDA (Mỹ), Dược thư Quốc gia Việt Nam và tờ hướng dẫn Cefalexin 500 mg của Domesco đều ghi chống chỉ định, vì có thể dị ứng nặng, kể cả sốc phản vệ.
+  - Nguồn: Tờ hướng dẫn Cefalexin 500 mg, Domesco, VD-29392-18, cập nhật 22/02/2018: “Cefalexin không dùng cho người bệnh có tiền sử dị ứng với kháng sinh nhóm cephalosporin.”
+- **an-uong**
+  - Cũ: Dược thư khuyên uống lúc đói, 1 giờ trước ăn. Bạn cứ theo
+  - Mới: Dược thư và tờ hướng dẫn Cefalexin 500 mg của Domesco (Việt Nam) dặn uống lúc đói, 1 giờ trước ăn. Bạn cứ theo
+  - Nguồn: Tờ hướng dẫn Cefalexin 500 mg, Domesco, VD-29392-18, cập nhật 22/02/2018: “Dùng uống xa bữa ăn, lúc đói, uống 1 giờ trước khi ăn.” (cùng tờ này cũng ghi “Thức ăn và đồ uống không có ảnh hưởng đến tác dụng của thuốc.”)
+- **bao-quan**
+  - Cũ: Cất viên nang, viên nén và bột pha trong bao bì kín, ở nhiệt độ phòng, tránh nóng, ẩm và ánh sáng, xa tầm tay trẻ em.
+  - Mới: Cất viên nang, viên nén và bột pha trong bao bì kín, ở nhiệt độ phòng, tránh nóng, ẩm và ánh sáng, xa tầm tay trẻ em. Với viên nang 500 mg bán ở Việt Nam, tờ hướng dẫn của Domesco và Hataphar đều ghi để nơi khô, dưới 30 độ C.
+  - Nguồn: Tờ hướng dẫn Cefalexin 500 mg, Domesco, VD-29392-18, cập nhật 22/02/2018: “Nơi khô, nhiệt độ dưới 30 °C, tránh ánh sáng.” Tờ hướng dẫn Cephalexin 500mg, Hataphar: “Nơi khô, nhiệt độ dưới 30°C.”
+- **bao-quan**
+  - Cũ: Ở Việt Nam, hãy xem nhãn trên chai hoặc hộp và hỏi bác sĩ hoặc dược sĩ. Đơn dài hơn số ngày đó thì đừng tự ngưng, hãy hỏi dược sĩ về chai mới.",
+  - Mới: Ở Việt Nam, hãy xem nhãn trên chai hoặc hộp và hỏi bác sĩ hoặc dược sĩ. Đơn dài hơn số ngày đó thì đừng tự ngưng, hãy hỏi dược sĩ về chai mới.",
+      "Đang chờ xác minh: trang Thuốc chưa tìm được tờ hướng dẫn chính thức của cefalexin dạng hỗn dịch bán ở Việt Nam, và vẫn đang tìm. Các tờ hướng dẫn trong nước mà trang đã đọc đều là của dạng viên. Vì vậy, các số ngày ở trên chỉ để tham khảo; con số chắc chắn nhất là số ghi trên nhãn chai thuốc của bạn.",
+  - Nguồn: Ghi chú của trang, theo yêu cầu của chủ trang
+
+Không dùng: mục Chống chỉ định của tờ Hataphar in “Cephalexin thường được dung nạp tốt ngay cả ở người bệnh dị ứng với kháng sinh nhóm cephalosporin”. Câu này ngược với Dược thư, nhãn FDA và tờ Domesco, nhiều khả năng in nhầm.

@@ -273,3 +273,37 @@ Lý do: Nhãn Anh cũng không khuyến cáo.
 
 Nguồn:
 - “Concomitant use of probenecid is not recommended.” (UK SmPC emc 10038, Augmentin Duo 400/57, 4.5, đọc lại dạng text)
+
+
+## Bổ sung từ tờ hướng dẫn thuốc trong nước (27/12/2026)
+
+Cả ba tờ đều là dạng viên, không có số ngày dùng của hỗn dịch đã pha. Chưa đối chiếu được với Cục Quản lý Dược vì trang tra cứu không truy cập được.
+
+- **canh-bao**
+  - Cũ: độ lọc cầu thận dưới 30 ml/phút (theo nhãn FDA), vì thuốc được thải chủ yếu qua thận.
+  - Mới: độ lọc cầu thận dưới 30 ml/phút (theo nhãn FDA và tờ hướng dẫn Curam 1000 mg ở Việt Nam), vì thuốc được thải chủ yếu qua thận.
+  - Nguồn: Tờ hướng dẫn Curam 1000 mg, Sandoz, bản in 27/10/2023: “Trên bệnh nhân có độ thanh thải creatinin dưới 30 ml/phút, không khuyến cáo sử dụng amoxicillin/acid clavulanic tỉ lệ 7:1”
+- **than-trong**
+  - Cũ: những thuốc này có thể tương tác;",
+        "đang dùng thuốc tránh thai (xem bên dưới)
+  - Mới: những thuốc này có thể tương tác;",
+        "đang dùng mycophenolat mofetil (thuốc chống thải ghép): tờ hướng dẫn Curam 1000 mg ghi lượng thuốc này trong máu có thể giảm, nên bác sĩ cần theo dõi chặt; đừng tự ngưng;",
+        "đang dùng thuốc tránh thai (xem bên dưới)
+  - Nguồn: Tờ hướng dẫn Curam 1000 mg, Sandoz, bản in 27/10/2023: “đã có báo cáo về việc giảm nồng độ của chất chuyển hóa có hoạt tính là acid mycophenolic (MPA) xấp xỉ 50%”, “việc theo dõi chặt chẽ cần được thực hiện”
+- **than-trong**
+  - Cũ: Dược thư Việt Nam cũng khuyên tránh, nhất là 3 tháng đầu, trừ khi bác sĩ chỉ định, vì còn ít kinh nghiệm ở người mang thai.
+  - Mới: Dược thư Việt Nam cũng khuyên tránh, nhất là 3 tháng đầu, trừ khi bác sĩ chỉ định, vì còn ít kinh nghiệm ở người mang thai; tờ hướng dẫn Curam 1000 mg ở Việt Nam dặn tương tự.
+  - Nguồn: Tờ hướng dẫn Curam 1000 mg, Sandoz, bản in 27/10/2023: “Nên tránh sử dụng thuốc trong thai kỳ, trừ khi được cân nhắc là cần thiết bởi thầy thuốc.”
+- **than-trong**
+  - Cũ: Cho con bú: thường dùng được, nhưng hãy hỏi dược sĩ hoặc bác sĩ.
+  - Mới: Cho con bú: thường dùng được, nhưng hãy hỏi dược sĩ hoặc bác sĩ. Tờ hướng dẫn Curam 1000 mg ở Việt Nam ghi chỉ nên dùng sau khi bác sĩ cân nhắc lợi và hại.
+  - Nguồn: Tờ hướng dẫn Curam 1000 mg, Sandoz, bản in 27/10/2023: “chỉ nên sử dụng trong thời kỳ cho con bú sau khi được cân nhắc nguy cơ/lợi ích bởi thầy thuốc.”
+- **bao-quan**
+  - Cũ: Dược thư ghi nhiệt độ bảo quản viên nén dưới 25 độ C.
+  - Mới: Dược thư ghi nhiệt độ bảo quản viên nén dưới 25 độ C, còn tờ hướng dẫn Curam 1000 mg ghi không để trên 30 độ C, nên hãy xem hộp thuốc của bạn.
+  - Nguồn: Tờ hướng dẫn Curam 1000 mg, Sandoz, bản in 27/10/2023: “Không bảo quản trên 30°C.”
+- **bao-quan**
+  - Cũ: hãy hỏi dược sĩ để lấy chai mới.",
+  - Mới: hãy hỏi dược sĩ để lấy chai mới.",
+      "Đang chờ xác minh: trang Thuốc chưa tìm được tờ hướng dẫn chính thức của amoxicilin và acid clavulanic dạng chai pha hỗn dịch bán ở Việt Nam, và vẫn đang tìm. Các tờ hướng dẫn trong nước mà trang đã đọc đều là của dạng viên hoặc gói bột uống một lần. Vì vậy, các số ngày ở trên chỉ để tham khảo; con số chắc chắn nhất là số ghi trên nhãn chai thuốc của bạn.",
+  - Nguồn: Ghi chú của trang, theo yêu cầu của chủ trang

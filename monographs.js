@@ -1231,6 +1231,7 @@ const MONOGRAPHS = {
       { title: "Augmentin (amoxicillin and clavulanate potassium) tablet, film coated: nhãn thuốc FDA", publisher: "DailyMed, Thư viện Y khoa Quốc gia Hoa Kỳ", url: "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=174cc098-fe49-4f1a-87e2-601c7573f0db" },
       { title: "Dược thư Quốc gia Việt Nam 2018, chuyên luận Amoxicilin và kali clavulanat", publisher: "Bộ Y tế, NXB Y học", url: "" },
       { title: "Augmentin Duo 400/57 powder for oral suspension: nhãn thuốc ở Anh (SmPC)", publisher: "electronic medicines compendium (emc)", url: "https://www.medicines.org.uk/emc/product/10038/smpc" },
+      { title: "Tờ hướng dẫn sử dụng Curam 1000 mg, viên nén bao phim (bản in 27/10/2023)", publisher: "Sandoz; bản scan, đang chờ đối chiếu với Cục Quản lý Dược", url: "" },
     ],
     "canh-bao": [
       "Đây là thuốc kháng sinh kê đơn. Bạn đừng tự mua uống khi bị cảm hay cúm: đây là bệnh do virus nên kháng sinh không có tác dụng, mà dùng khi không cần còn làm tăng nguy cơ sau này bị nhiễm khuẩn khó trị vì vi khuẩn nhờn thuốc.",
@@ -1239,7 +1240,7 @@ const MONOGRAPHS = {
         "Không dùng nếu bạn từng dị ứng với thuốc này hoặc kháng sinh nhóm penicilin, cephalosporin: Dược thư Quốc gia Việt Nam ghi chống chỉ định. Nhãn Augmentin ở Anh cấm nếu từng dị ứng penicilin, hoặc từng dị ứng nặng tức thì (như sốc phản vệ) với cephalosporin. Nhãn FDA (Mỹ) cấm nếu từng dị ứng nặng với một trong các nhóm này. Dị ứng nặng có thể nguy hiểm đến tính mạng.",
         "Không dùng nếu bạn từng bị vàng da hoặc tổn thương gan do chính thuốc này (ví dụ Augmentin): nhãn FDA và nhãn Augmentin ở Anh ghi chống chỉ định; Dược thư xếp vào mục thận trọng. Tổn thương gan thường hồi phục, nhưng đã có ca tử vong.",
         "Được khuyên tránh dùng khi đang mắc (theo nhãn FDA) hoặc nghi mắc (theo nhãn Augmentin ở Anh) bệnh tăng bạch cầu đơn nhân nhiễm khuẩn (sốt tuyến), vì rất dễ nổi ban đỏ. Dược thư cũng cảnh báo nguy cơ phát ban cao. Nếu nghi mình mắc bệnh này, hãy nói với bác sĩ trước khi uống.",
-        "Được khuyên tránh dùng viên 875 mg nếu thận suy nặng, độ lọc cầu thận dưới 30 ml/phút (theo nhãn FDA), vì thuốc được thải chủ yếu qua thận. Dược thư cũng dặn giảm liều và giãn giờ uống.",
+        "Được khuyên tránh dùng viên 875 mg nếu thận suy nặng, độ lọc cầu thận dưới 30 ml/phút (theo nhãn FDA và tờ hướng dẫn Curam 1000 mg ở Việt Nam), vì thuốc được thải chủ yếu qua thận. Dược thư cũng dặn giảm liều và giãn giờ uống.",
         "Được khuyên tránh dùng viên nhai và hỗn dịch có aspartam nếu bạn bị phenylceton niệu (PKU), vì aspartam tạo ra phenylalanin (theo nhãn FDA); Dược thư ghi phải thận trọng. Hãy xem thành phần trên hộp và nhờ dược sĩ chọn loại không có aspartam.",
         "Không dùng viên nén bao phim 250/125 cho trẻ dưới 40 kg, vì lượng acid clavulanic trong viên cao: Dược thư ghi không được dùng, nhãn FDA khuyên không dùng. Viên nhai 250 mg là loại khác, chứa ít acid clavulanic hơn (62,5 mg theo nhãn FDA), nên đừng đổi loại này lấy loại kia.",
         "Khi mang thai, nhất là 3 tháng đầu: được khuyên tránh dùng, trừ khi bác sĩ thấy thật cần và chỉ định (theo Dược thư và nhãn Augmentin ở Anh), vì kinh nghiệm dùng khi mang thai còn ít. Xem thêm đoạn về mang thai bên dưới.",
@@ -1274,12 +1275,13 @@ const MONOGRAPHS = {
         "từng bị vàng da hoặc rối loạn gan khi dùng kháng sinh khác, hoặc đang có bệnh gan: acid clavulanic làm tăng nguy cơ ứ mật ở gan, nhất là ở người cao tuổi;",
         "có bệnh thận;",
         "đang dùng thuốc chống đông warfarin, thuốc trị gút allopurinol hoặc methotrexat: những thuốc này có thể tương tác;",
+        "đang dùng mycophenolat mofetil (thuốc chống thải ghép): tờ hướng dẫn Curam 1000 mg ghi lượng thuốc này trong máu có thể giảm, nên bác sĩ cần theo dõi chặt; đừng tự ngưng;",
         "đang dùng thuốc tránh thai (xem bên dưới), đang cho con bú hoặc định có thai.",
       ],
       "Các tương tác cần biết: thuốc có thể kéo dài thời gian chảy máu, nên người dùng warfarin cần được theo dõi kỹ. Allopurinol dùng chung với amoxicilin làm tăng khả năng nổi mẩn. Methotrexat bị thải trừ chậm hơn, nên độc tính tăng. Thuốc cũng có thể đối kháng với các kháng sinh kìm khuẩn như tetracyclin, cloramphenicol, acid fusidic. Đừng tự ngưng warfarin hay thuốc khác đang được kê; hãy hỏi bác sĩ hoặc dược sĩ.",
       "Thuốc tránh thai: kháng sinh có thể làm thuốc tránh thai uống kém hiệu quả hơn (MedlinePlus, Dược thư cùng nhắc). Hãy dùng thêm biện pháp tránh thai khác trong thời gian uống kháng sinh và hỏi bác sĩ nên dùng cách nào.",
-      "Mang thai: NHS (Anh) cho biết thường dùng được nếu bác sĩ thấy cần; nhãn FDA (Mỹ) ghi chỉ dùng khi thật sự cần. Nhãn Augmentin ở Anh thì khuyên tránh, trừ khi bác sĩ thấy thiết yếu. Dược thư Việt Nam cũng khuyên tránh, nhất là 3 tháng đầu, trừ khi bác sĩ chỉ định, vì còn ít kinh nghiệm ở người mang thai. Bạn đang có thai hoặc định có thai, hãy báo bác sĩ. Nếu đã lỡ uống, đừng quá hoảng và đừng tự ngưng thuốc được kê; hãy gọi bác sĩ để được tư vấn.",
-      "Cho con bú: thường dùng được, nhưng hãy hỏi dược sĩ hoặc bác sĩ. Bạn nên để ý nếu bé bị tiêu chảy, tưa lưỡi, nổi mẩn, bú kém, quấy khóc hoặc ngủ li bì bất thường.",
+      "Mang thai: NHS (Anh) cho biết thường dùng được nếu bác sĩ thấy cần; nhãn FDA (Mỹ) ghi chỉ dùng khi thật sự cần. Nhãn Augmentin ở Anh thì khuyên tránh, trừ khi bác sĩ thấy thiết yếu. Dược thư Việt Nam cũng khuyên tránh, nhất là 3 tháng đầu, trừ khi bác sĩ chỉ định, vì còn ít kinh nghiệm ở người mang thai; tờ hướng dẫn Curam 1000 mg ở Việt Nam dặn tương tự. Bạn đang có thai hoặc định có thai, hãy báo bác sĩ. Nếu đã lỡ uống, đừng quá hoảng và đừng tự ngưng thuốc được kê; hãy gọi bác sĩ để được tư vấn.",
+      "Cho con bú: thường dùng được, nhưng hãy hỏi dược sĩ hoặc bác sĩ. Tờ hướng dẫn Curam 1000 mg ở Việt Nam ghi chỉ nên dùng sau khi bác sĩ cân nhắc lợi và hại. Bạn nên để ý nếu bé bị tiêu chảy, tưa lưỡi, nổi mẩn, bú kém, quấy khóc hoặc ngủ li bì bất thường.",
       "Người bệnh tiểu đường thử đường trong nước tiểu: MedlinePlus khuyên dùng que thử Clinistix hoặc TesTape thay vì Clinitest.",
     ],
     "an-uong": [
@@ -1302,8 +1304,9 @@ const MONOGRAPHS = {
       "Tổn thương gan do thuốc có thể xảy ra muộn, kể cả sau khi đã ngưng thuốc, và Dược thư ghi có thể nặng và kéo dài vài tháng. Vì vậy hãy báo bác sĩ nếu có dấu hiệu vàng da dù bạn đã uống xong thuốc.",
     ],
     "bao-quan": [
-      "Cất thuốc trong hộp gốc, đậy kín, ở nơi khô mát, tránh nóng ẩm và xa tầm tay trẻ em. Đừng để trong phòng tắm. Dược thư ghi nhiệt độ bảo quản viên nén dưới 25 độ C.",
+      "Cất thuốc trong hộp gốc, đậy kín, ở nơi khô mát, tránh nóng ẩm và xa tầm tay trẻ em. Đừng để trong phòng tắm. Dược thư ghi nhiệt độ bảo quản viên nén dưới 25 độ C, còn tờ hướng dẫn Curam 1000 mg ghi không để trên 30 độ C, nên hãy xem hộp thuốc của bạn.",
       "Hỗn dịch đã pha trong chai thì để trong tủ lạnh, đậy kín, không để đông đá. Số ngày dùng được khác nhau vì mỗi hãng pha một công thức: MedlinePlus và nhãn Augmentin ở Mỹ ghi bỏ sau 10 ngày; nhãn Augmentin ở Anh và Dược thư Việt Nam ghi 7 ngày. Ở Việt Nam, hãy xem nhãn trên chai hoặc hộp và hỏi bác sĩ hoặc dược sĩ. Nếu đợt thuốc dài hơn số ngày đó, đừng tự ngưng; hãy hỏi dược sĩ để lấy chai mới.",
+      "Đang chờ xác minh: trang Thuốc chưa tìm được tờ hướng dẫn chính thức của amoxicilin và acid clavulanic dạng chai pha hỗn dịch bán ở Việt Nam, và vẫn đang tìm. Các tờ hướng dẫn trong nước mà trang đã đọc đều là của dạng viên hoặc gói bột uống một lần. Vì vậy, các số ngày ở trên chỉ để tham khảo; con số chắc chắn nhất là số ghi trên nhãn chai thuốc của bạn.",
       "Thuốc thừa hoặc hết hạn thì đừng xả xuống bồn cầu. Hãy mang đến nhà thuốc hoặc nơi thu hồi thuốc cũ nếu có.",
       "Đây là thuốc kê đơn cho đúng bệnh của bạn. Đừng tự giữ lại uống lần sau hoặc đưa cho người khác.",
     ],
@@ -1539,12 +1542,14 @@ const MONOGRAPHS = {
       { title: "Cefalexin 250mg/5ml Powder for Oral Suspension: nhãn thuốc ở Anh (SmPC)", publisher: "electronic medicines compendium (emc)", url: "https://www.medicines.org.uk/emc/product/551/smpc" },
       { title: "Cefalexin 125 mg/5 ml Granules for oral suspension (Keflex): nhãn thuốc ở Anh (SmPC)", publisher: "electronic medicines compendium (emc)", url: "https://www.medicines.org.uk/emc/product/9144/smpc" },
       { title: "Cephalexin, Drugs and Lactation Database (LactMed)", publisher: "PubMed, Thư viện Y khoa Quốc gia Hoa Kỳ", url: "https://pubmed.ncbi.nlm.nih.gov/30000547/" },
+      { title: "Tờ hướng dẫn sử dụng Cefalexin 500 mg, viên nang cứng (VD-29392-18, cập nhật 22/02/2018)", publisher: "Domesco; bản PDF, đang chờ đối chiếu với Cục Quản lý Dược", url: "" },
+      { title: "Tờ hướng dẫn sử dụng Cephalexin 500mg, viên nang cứng", publisher: "Hataphar; bản scan cũ trên vnras.com, đang chờ đối chiếu với Cục Quản lý Dược", url: "" },
     ],
     "canh-bao": [
       "Cefalexin là kháng sinh kê đơn. Thuốc chỉ diệt vi khuẩn, không có tác dụng với cảm lạnh, cúm hay các bệnh do virus khác, nên đừng tự uống mỗi khi sốt hay đau họng.",
       "Không dùng hoặc được khuyên tránh dùng (kèm nguồn):",
       [
-        "Không dùng nếu bạn từng dị ứng với cefalexin hoặc kháng sinh cephalosporin khác (như cefuroxim, cefixim): nhãn FDA (Mỹ) và Dược thư Quốc gia Việt Nam đều ghi chống chỉ định, vì có thể dị ứng nặng, kể cả sốc phản vệ.",
+        "Không dùng nếu bạn từng dị ứng với cefalexin hoặc kháng sinh cephalosporin khác (như cefuroxim, cefixim): nhãn FDA (Mỹ), Dược thư Quốc gia Việt Nam và tờ hướng dẫn Cefalexin 500 mg của Domesco đều ghi chống chỉ định, vì có thể dị ứng nặng, kể cả sốc phản vệ.",
         "Không dùng nếu bạn từng bị sốc phản vệ hoặc dị ứng nặng tức thì do penicilin (như amoxicilin): nhãn FDA dặn thận trọng vì dị ứng chéo có thể tới khoảng 10% người từng dị ứng penicilin, còn Dược thư ghi không dùng.",
         "Được khuyên tránh dùng chung với probenecid (thuốc trị gút), vì thận thải cefalexin chậm lại (theo nhãn FDA). Dược thư thì cho rằng thường không đáng lo. Đừng tự ngưng thuốc gút, hãy hỏi bác sĩ.",
       ],
@@ -1582,7 +1587,7 @@ const MONOGRAPHS = {
       "Dùng kháng sinh dài ngày có thể làm vi khuẩn hoặc nấm không nhạy phát triển quá mức, kể cả vi khuẩn Clostridium difficile gây viêm đại tràng. Vì vậy nếu bạn bị tiêu chảy nặng trong hoặc sau khi dùng kháng sinh, hãy báo ngay cho bác sĩ.",
     ],
     "an-uong": [
-      "Ăn uống bình thường, không cần kiêng. Thức ăn có thể làm thuốc hấp thu chậm hơn một chút, còn tổng lượng thuốc vào máu gần như không đổi. Về giờ uống thì các nguồn hơi khác nhau: NHS, MedlinePlus và nhãn thuốc ở Mỹ, ở Anh cho biết lúc no hay đói đều được; Dược thư khuyên uống lúc đói, 1 giờ trước ăn. Bạn cứ theo lời bác sĩ hoặc nhãn thuốc, quan trọng là uống đều và đủ liều.",
+      "Ăn uống bình thường, không cần kiêng. Thức ăn có thể làm thuốc hấp thu chậm hơn một chút, còn tổng lượng thuốc vào máu gần như không đổi. Về giờ uống thì các nguồn hơi khác nhau: NHS, MedlinePlus và nhãn thuốc ở Mỹ, ở Anh cho biết lúc no hay đói đều được; Dược thư và tờ hướng dẫn Cefalexin 500 mg của Domesco (Việt Nam) dặn uống lúc đói, 1 giờ trước ăn. Bạn cứ theo lời bác sĩ hoặc nhãn thuốc, quan trọng là uống đều và đủ liều.",
       "Theo NHS, bạn có thể ăn uống bình thường trong lúc dùng cefalexin.",
     ],
     "quen-lieu": [
@@ -1601,8 +1606,9 @@ const MONOGRAPHS = {
       ],
     ],
     "bao-quan": [
-      "Cất viên nang, viên nén và bột pha trong bao bì kín, ở nhiệt độ phòng, tránh nóng, ẩm và ánh sáng, xa tầm tay trẻ em.",
+      "Cất viên nang, viên nén và bột pha trong bao bì kín, ở nhiệt độ phòng, tránh nóng, ẩm và ánh sáng, xa tầm tay trẻ em. Với viên nang 500 mg bán ở Việt Nam, tờ hướng dẫn của Domesco và Hataphar đều ghi để nơi khô, dưới 30 độ C.",
       "Hỗn dịch đã pha nước thì để trong tủ lạnh. Số ngày dùng được khác nhau vì mỗi hãng pha một công thức: MedlinePlus và nhãn cefalexin ở Mỹ ghi 14 ngày; ở Anh có nhãn ghi 14 ngày, có nhãn ghi 10 ngày; Dược thư Việt Nam ghi 10 ngày. Ở Việt Nam, hãy xem nhãn trên chai hoặc hộp và hỏi bác sĩ hoặc dược sĩ. Đơn dài hơn số ngày đó thì đừng tự ngưng, hãy hỏi dược sĩ về chai mới.",
+      "Đang chờ xác minh: trang Thuốc chưa tìm được tờ hướng dẫn chính thức của cefalexin dạng hỗn dịch bán ở Việt Nam, và vẫn đang tìm. Các tờ hướng dẫn trong nước mà trang đã đọc đều là của dạng viên. Vì vậy, các số ngày ở trên chỉ để tham khảo; con số chắc chắn nhất là số ghi trên nhãn chai thuốc của bạn.",
       "Thuốc thừa hoặc hết hạn đừng xả xuống bồn cầu hay bồn rửa. Hãy mang đến nhà thuốc hoặc cơ sở y tế có nhận thuốc cũ để họ xử lý an toàn.",
     ],
     "qua-lieu": [
